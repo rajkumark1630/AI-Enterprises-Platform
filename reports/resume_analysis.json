@@ -1,0 +1,31 @@
+{
+    "candidate_name": "Raj Kumar",
+    "skills": [
+        "Python",
+        "SQL",
+        "FastAPI",
+        "Machine Learning",
+        "Pandas",
+        "Scikit-learn",
+        "REST APIs",
+        "MySQL"
+    ],
+    "education": [
+        "Bachelor of Computer Science"
+    ],
+    "experience_years": 2.0,
+    "job_suitability_score": 100,
+    "strengths": [
+        "Python",
+        "SQL",
+        "FastAPI",
+        "Machine Learning",
+        "2 years of Python Developer experience",
+        "FastAPI REST API development",
+        "SQL queries for data analysis",
+        "Basic ML models using Pandas and Scikit-learn"
+    ],
+    "skill_gaps": [],
+    "reasoning": "Raj Kumar has exactly 2 years of experience as a Python Developer and lists all required skills: Python, SQL, FastAPI, and Machine Learning. His work experience includes developing REST APIs with FastAPI, writing SQL queries, and building basic ML models with Pandas and Scikit-learn.",
+    "recommendation": "Suitable"
+}

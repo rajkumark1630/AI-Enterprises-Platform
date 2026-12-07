@@ -1,0 +1,1102 @@
+[
+    {
+        "candidate_id": 1,
+        "name": "Candidate_1",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 5,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 2,
+        "name": "Candidate_2",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 8,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 3,
+        "name": "Candidate_3",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 7,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 4,
+        "name": "Candidate_4",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 0,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 5,
+        "name": "Candidate_5",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 4,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 6,
+        "name": "Candidate_6",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 9,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 7,
+        "name": "Candidate_7",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 7,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 8,
+        "name": "Candidate_8",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 2,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 9,
+        "name": "Candidate_9",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 10,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 10,
+        "name": "Candidate_10",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 3,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 11,
+        "name": "Candidate_11",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 6,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 12,
+        "name": "Candidate_12",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 8,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 13,
+        "name": "Candidate_13",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 5,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 14,
+        "name": "Candidate_14",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 10,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 15,
+        "name": "Candidate_15",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 5,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 16,
+        "name": "Candidate_16",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 8,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 17,
+        "name": "Candidate_17",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 3,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 18,
+        "name": "Candidate_18",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 1,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 19,
+        "name": "Candidate_19",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 9,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 20,
+        "name": "Candidate_20",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 3,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 21,
+        "name": "Candidate_21",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 3,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 22,
+        "name": "Candidate_22",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 1,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 23,
+        "name": "Candidate_23",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 10,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 24,
+        "name": "Candidate_24",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 4,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 25,
+        "name": "Candidate_25",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 5,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 26,
+        "name": "Candidate_26",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 4,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 27,
+        "name": "Candidate_27",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 10,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 28,
+        "name": "Candidate_28",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 10,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 29,
+        "name": "Candidate_29",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 0,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 30,
+        "name": "Candidate_30",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 3,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 31,
+        "name": "Candidate_31",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 5,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 32,
+        "name": "Candidate_32",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 1,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 33,
+        "name": "Candidate_33",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 0,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 34,
+        "name": "Candidate_34",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 5,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 35,
+        "name": "Candidate_35",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 7,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 36,
+        "name": "Candidate_36",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 5,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 37,
+        "name": "Candidate_37",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 7,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 38,
+        "name": "Candidate_38",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 2,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 39,
+        "name": "Candidate_39",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 8,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 40,
+        "name": "Candidate_40",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 7,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 41,
+        "name": "Candidate_41",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 7,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 42,
+        "name": "Candidate_42",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 1,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 43,
+        "name": "Candidate_43",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 10,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 44,
+        "name": "Candidate_44",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 5,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 45,
+        "name": "Candidate_45",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 6,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 46,
+        "name": "Candidate_46",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 2,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 47,
+        "name": "Candidate_47",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 8,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 48,
+        "name": "Candidate_48",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 8,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 49,
+        "name": "Candidate_49",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 2,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 50,
+        "name": "Candidate_50",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 6,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 51,
+        "name": "Candidate_51",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 9,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 52,
+        "name": "Candidate_52",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 0,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 53,
+        "name": "Candidate_53",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 1,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 54,
+        "name": "Candidate_54",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 0,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 55,
+        "name": "Candidate_55",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 0,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 56,
+        "name": "Candidate_56",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 2,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 57,
+        "name": "Candidate_57",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 3,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 58,
+        "name": "Candidate_58",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 3,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 59,
+        "name": "Candidate_59",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 8,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 60,
+        "name": "Candidate_60",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 8,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 61,
+        "name": "Candidate_61",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 10,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 62,
+        "name": "Candidate_62",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 0,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 63,
+        "name": "Candidate_63",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 9,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 64,
+        "name": "Candidate_64",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 4,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 65,
+        "name": "Candidate_65",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 10,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 66,
+        "name": "Candidate_66",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 3,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 67,
+        "name": "Candidate_67",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 4,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 68,
+        "name": "Candidate_68",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 5,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 69,
+        "name": "Candidate_69",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 6,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 70,
+        "name": "Candidate_70",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 9,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 71,
+        "name": "Candidate_71",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 5,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 72,
+        "name": "Candidate_72",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 4,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 73,
+        "name": "Candidate_73",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 1,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 74,
+        "name": "Candidate_74",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 3,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 75,
+        "name": "Candidate_75",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 3,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 76,
+        "name": "Candidate_76",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 10,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 77,
+        "name": "Candidate_77",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 7,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 78,
+        "name": "Candidate_78",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 5,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 79,
+        "name": "Candidate_79",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 2,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 80,
+        "name": "Candidate_80",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 9,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 81,
+        "name": "Candidate_81",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 5,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 82,
+        "name": "Candidate_82",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 3,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 83,
+        "name": "Candidate_83",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 6,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 84,
+        "name": "Candidate_84",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 0,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 85,
+        "name": "Candidate_85",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 9,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 86,
+        "name": "Candidate_86",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 1,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 87,
+        "name": "Candidate_87",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 9,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 88,
+        "name": "Candidate_88",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 7,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 89,
+        "name": "Candidate_89",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 6,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 90,
+        "name": "Candidate_90",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 0,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 91,
+        "name": "Candidate_91",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 9,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 92,
+        "name": "Candidate_92",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "NLP"
+        ],
+        "experience_years": 0,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 93,
+        "name": "Candidate_93",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 5,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 94,
+        "name": "Candidate_94",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 3,
+        "education": "B.E Computer Science"
+    },
+    {
+        "candidate_id": 95,
+        "name": "Candidate_95",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 4,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 96,
+        "name": "Candidate_96",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 0,
+        "education": "B.Tech IT"
+    },
+    {
+        "candidate_id": 97,
+        "name": "Candidate_97",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 2,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 98,
+        "name": "Candidate_98",
+        "skills": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+        ],
+        "experience_years": 8,
+        "education": "M.Sc Computer Science"
+    },
+    {
+        "candidate_id": 99,
+        "name": "Candidate_99",
+        "skills": [
+            "Python",
+            "SQL",
+            "Machine Learning"
+        ],
+        "experience_years": 3,
+        "education": "MCA"
+    },
+    {
+        "candidate_id": 100,
+        "name": "Candidate_100",
+        "skills": [
+            "React",
+            "JavaScript",
+            "HTML"
+        ],
+        "experience_years": 0,
+        "education": "B.Tech IT"
+    }
+]

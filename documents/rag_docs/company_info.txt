@@ -1,0 +1,29 @@
+COMPANY INFORMATION
+
+1. Company Overview
+Our company provides digital products and customer support services.
+Our goal is to improve customer satisfaction through technology.
+
+2. Departments
+The company has the following departments:
+Human Resources
+Information Technology
+Finance
+Sales
+Customer Support
+Operations
+
+3. Human Resources
+The HR department manages employee recruitment, onboarding, attendance, and training.
+
+4. Information Technology
+The IT department manages software applications, infrastructure, databases, and security.
+
+5. Finance
+The Finance department manages payments, refunds, invoices, and financial reports.
+
+6. Sales
+The Sales department manages customer relationships, sales transactions, and revenue growth.
+
+7. Operations
+The Operations department manages business processes and daily operational activities

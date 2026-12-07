@@ -1,0 +1,25 @@
+CUSTOMER SUPPORT OPERATIONS
+
+1. Ticket Management
+Every customer support request must have a unique ticket ID.
+Support tickets must be categorized based on the customer issue.
+
+2. Ticket Priority
+Critical tickets involve payment failures and account security issues.
+High priority tickets involve major service interruptions.
+Medium priority tickets involve general technical problems.
+Low priority tickets involve basic information requests.
+
+3. Response Time
+Critical tickets should receive an immediate response.
+High priority tickets should receive a response within 2 hours.
+Medium priority tickets should receive a response within 8 hours.
+Low priority tickets should receive a response within 24 hours.
+
+4. Escalation Process
+Unresolved critical tickets must be escalated to the support manager.
+Payment-related complaints must be reviewed by the finance team.
+
+5. Customer Communication
+Support employees must communicate politely.
+Every ticket update must be recorded in the support system.

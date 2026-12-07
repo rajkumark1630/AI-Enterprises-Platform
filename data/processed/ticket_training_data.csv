@@ -1,0 +1,801 @@
+ticket_text,category,intent,priority,sentiment
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+My payment was deducted twice,Billing,Refund,High,Negative
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+I need a copy of my invoice,Billing,Information,Low,Neutral
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+Please refund my payment,Billing,Refund,High,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+My subscription amount is incorrect,Billing,Complaint,Medium,Negative
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+I have a question about my bill,Billing,Information,Low,Neutral
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+The application keeps crashing,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+My software is not working,Technical,Technical Help,High,Negative
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+I need help installing the application,Technical,Technical Help,Medium,Neutral
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+The website is very slow,Technical,Complaint,Medium,Negative
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+How can I update the software,Technical,Information,Low,Neutral
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+I cannot login to my account,Account,Technical Help,High,Negative
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+Please reset my account password,Account,Technical Help,Medium,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+I want to update my profile,Account,Information,Low,Neutral
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+My account has been locked,Account,Complaint,High,Negative
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+I want to change my registered email,Account,Information,Low,Neutral
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+My order delivery is delayed,Delivery,Complaint,High,Negative
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+Where is my shipment,Delivery,Information,Medium,Neutral
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+I received a damaged product,Delivery,Complaint,High,Negative
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+Please check my delivery status,Delivery,Information,Low,Neutral
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative
+My order has not arrived,Delivery,Complaint,High,Negative

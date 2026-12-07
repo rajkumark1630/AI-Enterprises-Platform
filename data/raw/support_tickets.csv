@@ -1,0 +1,1001 @@
+ticket_id,customer_id,ticket_text,category,priority,sentiment,intent
+1,221,Application is not working,Technical,Critical,Neutral,Technical Help
+2,237,Application is not working,Technical,Medium,Neutral,Technical Help
+3,692,My payment was deducted twice,Delivery,High,Negative,Technical Help
+4,665,The product is not working properly,Account,Medium,Negative,Complaint
+5,964,Please refund my payment,Technical,Low,Negative,Refund
+6,646,The product is not working properly,Account,High,Positive,Refund
+7,977,I am unhappy with customer support,Technical,Medium,Positive,Complaint
+8,47,I cannot login to my account,Billing,Low,Neutral,Refund
+9,794,I am unhappy with customer support,Delivery,Critical,Neutral,Information
+10,577,I need help with my subscription,Account,Critical,Positive,Refund
+11,2,I cannot login to my account,Delivery,Critical,Neutral,Information
+12,317,The product is not working properly,Delivery,Critical,Neutral,Technical Help
+13,608,I need help with my subscription,Account,Low,Neutral,Complaint
+14,395,I am unhappy with customer support,Delivery,Low,Neutral,Information
+15,34,My payment was deducted twice,Delivery,Medium,Neutral,Information
+16,716,My order delivery is delayed,Delivery,Medium,Positive,Technical Help
+17,999,Please refund my payment,Delivery,Medium,Neutral,Technical Help
+18,81,Application is not working,Account,Medium,Negative,Technical Help
+19,229,I am unhappy with customer support,Technical,Low,Negative,Information
+20,608,I need help with my subscription,Billing,Medium,Neutral,Information
+21,113,I cannot login to my account,Technical,Critical,Neutral,Complaint
+22,437,Please refund my payment,Technical,Low,Neutral,Information
+23,939,I am unhappy with customer support,Delivery,High,Neutral,Technical Help
+24,674,The product is not working properly,Technical,High,Neutral,Information
+25,896,Please refund my payment,Technical,High,Negative,Information
+26,805,Application is not working,Account,Low,Neutral,Complaint
+27,772,My order delivery is delayed,Account,High,Negative,Technical Help
+28,292,My order delivery is delayed,Account,Critical,Neutral,Refund
+29,539,I cannot login to my account,Technical,Medium,Positive,Information
+30,513,The product is not working properly,Technical,Critical,Negative,Complaint
+31,590,Please refund my payment,Billing,Medium,Positive,Refund
+32,991,My payment was deducted twice,Delivery,Medium,Positive,Complaint
+33,118,I need help with my subscription,Billing,Critical,Neutral,Information
+34,921,I am unhappy with customer support,Technical,High,Negative,Technical Help
+35,380,I am unhappy with customer support,Delivery,Medium,Positive,Refund
+36,251,My payment was deducted twice,Billing,High,Neutral,Technical Help
+37,869,Please refund my payment,Delivery,Low,Positive,Complaint
+38,581,My payment was deducted twice,Billing,Medium,Negative,Information
+39,110,I cannot login to my account,Billing,Medium,Negative,Technical Help
+40,342,The product is not working properly,Account,Critical,Positive,Information
+41,597,I am unhappy with customer support,Delivery,Low,Negative,Technical Help
+42,995,Application is not working,Technical,Low,Neutral,Information
+43,566,Please refund my payment,Technical,High,Negative,Information
+44,407,The product is not working properly,Technical,Low,Positive,Complaint
+45,957,I am unhappy with customer support,Billing,Medium,Neutral,Complaint
+46,196,The product is not working properly,Technical,Medium,Positive,Complaint
+47,200,Please refund my payment,Delivery,High,Positive,Information
+48,417,My order delivery is delayed,Billing,Low,Neutral,Complaint
+49,680,I need help with my subscription,Delivery,Critical,Negative,Refund
+50,34,I am unhappy with customer support,Technical,High,Neutral,Refund
+51,157,Application is not working,Delivery,Critical,Neutral,Refund
+52,477,Please refund my payment,Technical,Low,Neutral,Complaint
+53,862,I am unhappy with customer support,Billing,Medium,Positive,Information
+54,970,My payment was deducted twice,Technical,Medium,Negative,Information
+55,433,The product is not working properly,Account,Medium,Neutral,Information
+56,748,I cannot login to my account,Technical,Medium,Positive,Complaint
+57,639,My order delivery is delayed,Billing,Medium,Positive,Complaint
+58,339,The product is not working properly,Billing,Medium,Positive,Refund
+59,236,My payment was deducted twice,Technical,Medium,Neutral,Technical Help
+60,480,I need help with my subscription,Billing,Low,Negative,Technical Help
+61,803,I need help with my subscription,Account,Low,Neutral,Technical Help
+62,146,I need help with my subscription,Account,High,Positive,Refund
+63,178,Please refund my payment,Account,Medium,Positive,Refund
+64,965,I cannot login to my account,Technical,High,Neutral,Complaint
+65,241,My payment was deducted twice,Technical,High,Negative,Complaint
+66,48,I cannot login to my account,Account,Critical,Positive,Refund
+67,94,I need help with my subscription,Technical,Medium,Negative,Complaint
+68,300,My payment was deducted twice,Account,Low,Neutral,Technical Help
+69,939,Please refund my payment,Delivery,Low,Neutral,Technical Help
+70,329,Please refund my payment,Delivery,Low,Negative,Complaint
+71,948,Please refund my payment,Billing,Critical,Neutral,Complaint
+72,550,I need help with my subscription,Technical,Critical,Negative,Complaint
+73,348,Application is not working,Technical,Medium,Neutral,Refund
+74,822,I am unhappy with customer support,Delivery,Critical,Negative,Information
+75,730,Please refund my payment,Technical,Medium,Neutral,Complaint
+76,643,My order delivery is delayed,Delivery,Low,Positive,Refund
+77,134,Application is not working,Billing,Low,Positive,Technical Help
+78,990,My payment was deducted twice,Technical,High,Negative,Technical Help
+79,827,My payment was deducted twice,Billing,Critical,Positive,Technical Help
+80,299,My payment was deducted twice,Technical,Medium,Neutral,Refund
+81,602,Please refund my payment,Account,Medium,Negative,Information
+82,753,Application is not working,Delivery,Low,Positive,Complaint
+83,146,I need help with my subscription,Delivery,High,Positive,Complaint
+84,571,I need help with my subscription,Technical,Medium,Positive,Information
+85,878,Please refund my payment,Technical,Medium,Positive,Technical Help
+86,181,The product is not working properly,Account,High,Negative,Technical Help
+87,871,My order delivery is delayed,Technical,Low,Negative,Complaint
+88,208,Please refund my payment,Account,High,Neutral,Refund
+89,313,I need help with my subscription,Account,Low,Neutral,Technical Help
+90,22,I cannot login to my account,Billing,High,Negative,Technical Help
+91,785,I am unhappy with customer support,Billing,High,Positive,Technical Help
+92,509,Please refund my payment,Technical,Critical,Neutral,Complaint
+93,164,I am unhappy with customer support,Delivery,Medium,Neutral,Complaint
+94,464,I need help with my subscription,Delivery,High,Positive,Complaint
+95,934,I am unhappy with customer support,Technical,Low,Neutral,Refund
+96,908,The product is not working properly,Account,Low,Positive,Complaint
+97,29,I am unhappy with customer support,Technical,Medium,Negative,Information
+98,120,Application is not working,Account,Critical,Positive,Refund
+99,156,I am unhappy with customer support,Account,Critical,Positive,Technical Help
+100,251,I need help with my subscription,Technical,Critical,Positive,Information
+101,681,I cannot login to my account,Billing,Critical,Neutral,Refund
+102,344,Please refund my payment,Billing,High,Positive,Complaint
+103,210,Application is not working,Technical,Low,Positive,Information
+104,588,My order delivery is delayed,Technical,Low,Negative,Refund
+105,182,I cannot login to my account,Billing,Medium,Positive,Information
+106,768,Please refund my payment,Billing,High,Negative,Complaint
+107,891,The product is not working properly,Delivery,Critical,Neutral,Information
+108,916,My payment was deducted twice,Billing,Low,Negative,Information
+109,269,My payment was deducted twice,Delivery,High,Neutral,Complaint
+110,858,My payment was deducted twice,Billing,Critical,Positive,Technical Help
+111,453,I need help with my subscription,Technical,High,Negative,Information
+112,795,The product is not working properly,Delivery,High,Neutral,Information
+113,794,Application is not working,Delivery,Medium,Positive,Information
+114,675,I cannot login to my account,Billing,Medium,Negative,Technical Help
+115,829,I cannot login to my account,Technical,Low,Positive,Complaint
+116,18,Please refund my payment,Billing,Low,Neutral,Complaint
+117,627,Please refund my payment,Technical,Low,Neutral,Technical Help
+118,961,Application is not working,Billing,Critical,Negative,Technical Help
+119,158,The product is not working properly,Account,Low,Negative,Complaint
+120,527,My order delivery is delayed,Billing,Low,Positive,Complaint
+121,897,The product is not working properly,Delivery,Critical,Positive,Complaint
+122,724,My payment was deducted twice,Billing,Low,Neutral,Complaint
+123,766,I cannot login to my account,Account,Medium,Negative,Technical Help
+124,194,Application is not working,Billing,High,Negative,Refund
+125,335,I cannot login to my account,Account,Medium,Negative,Complaint
+126,564,My payment was deducted twice,Account,Medium,Neutral,Complaint
+127,676,My payment was deducted twice,Billing,Critical,Neutral,Technical Help
+128,168,I need help with my subscription,Delivery,Medium,Positive,Complaint
+129,865,My order delivery is delayed,Delivery,Medium,Positive,Technical Help
+130,418,Application is not working,Account,Low,Negative,Technical Help
+131,182,The product is not working properly,Delivery,Low,Positive,Technical Help
+132,566,Please refund my payment,Billing,Low,Positive,Complaint
+133,159,I cannot login to my account,Technical,Medium,Negative,Complaint
+134,102,My order delivery is delayed,Account,Medium,Neutral,Refund
+135,542,I need help with my subscription,Account,Low,Neutral,Technical Help
+136,505,The product is not working properly,Billing,Low,Neutral,Information
+137,846,I cannot login to my account,Billing,Low,Negative,Information
+138,254,Application is not working,Technical,Critical,Negative,Technical Help
+139,980,The product is not working properly,Billing,Critical,Negative,Refund
+140,361,The product is not working properly,Technical,High,Neutral,Technical Help
+141,183,My payment was deducted twice,Technical,Critical,Neutral,Information
+142,713,The product is not working properly,Delivery,Medium,Negative,Information
+143,589,Application is not working,Technical,High,Neutral,Complaint
+144,316,I cannot login to my account,Account,High,Positive,Information
+145,688,The product is not working properly,Billing,Critical,Negative,Information
+146,908,I cannot login to my account,Billing,Critical,Neutral,Technical Help
+147,147,The product is not working properly,Delivery,High,Positive,Technical Help
+148,588,The product is not working properly,Delivery,Low,Negative,Refund
+149,567,I need help with my subscription,Account,Critical,Neutral,Information
+150,703,Please refund my payment,Delivery,High,Positive,Complaint
+151,822,Please refund my payment,Billing,Critical,Neutral,Complaint
+152,296,I need help with my subscription,Account,Medium,Neutral,Refund
+153,390,Please refund my payment,Billing,High,Neutral,Information
+154,11,I cannot login to my account,Delivery,Low,Neutral,Complaint
+155,122,My payment was deducted twice,Technical,Critical,Positive,Technical Help
+156,41,The product is not working properly,Delivery,High,Negative,Refund
+157,19,I cannot login to my account,Account,High,Neutral,Refund
+158,789,My order delivery is delayed,Billing,Medium,Negative,Refund
+159,338,I need help with my subscription,Account,Medium,Negative,Technical Help
+160,269,Application is not working,Account,Critical,Positive,Refund
+161,153,I need help with my subscription,Account,Low,Positive,Refund
+162,218,My payment was deducted twice,Account,Critical,Negative,Technical Help
+163,105,I am unhappy with customer support,Technical,Low,Neutral,Technical Help
+164,300,Application is not working,Account,Medium,Neutral,Information
+165,443,I need help with my subscription,Billing,Critical,Negative,Refund
+166,670,Application is not working,Delivery,Medium,Neutral,Refund
+167,32,Application is not working,Technical,Critical,Neutral,Refund
+168,49,My order delivery is delayed,Account,High,Neutral,Information
+169,135,My payment was deducted twice,Delivery,Critical,Neutral,Information
+170,978,The product is not working properly,Delivery,High,Positive,Information
+171,963,My payment was deducted twice,Delivery,Medium,Positive,Refund
+172,332,I am unhappy with customer support,Delivery,Critical,Positive,Information
+173,955,The product is not working properly,Technical,Medium,Positive,Refund
+174,624,My payment was deducted twice,Account,Medium,Positive,Information
+175,451,My payment was deducted twice,Account,Critical,Neutral,Technical Help
+176,923,The product is not working properly,Account,High,Negative,Information
+177,382,My order delivery is delayed,Delivery,High,Positive,Refund
+178,869,My order delivery is delayed,Technical,High,Positive,Technical Help
+179,851,Application is not working,Technical,High,Neutral,Information
+180,224,Application is not working,Technical,Low,Positive,Complaint
+181,404,I cannot login to my account,Technical,Low,Positive,Technical Help
+182,243,I cannot login to my account,Delivery,Critical,Positive,Technical Help
+183,791,Please refund my payment,Technical,High,Negative,Information
+184,730,I am unhappy with customer support,Account,Medium,Positive,Information
+185,175,I am unhappy with customer support,Technical,High,Positive,Technical Help
+186,119,I am unhappy with customer support,Delivery,High,Negative,Refund
+187,460,Application is not working,Billing,High,Positive,Refund
+188,372,Please refund my payment,Billing,High,Neutral,Technical Help
+189,315,Please refund my payment,Delivery,Medium,Neutral,Complaint
+190,366,I cannot login to my account,Account,Critical,Negative,Information
+191,115,I need help with my subscription,Billing,High,Negative,Information
+192,720,I need help with my subscription,Technical,High,Neutral,Complaint
+193,38,I am unhappy with customer support,Technical,Critical,Negative,Refund
+194,228,My order delivery is delayed,Billing,Medium,Neutral,Refund
+195,895,Application is not working,Technical,Medium,Negative,Complaint
+196,438,My payment was deducted twice,Delivery,Medium,Negative,Refund
+197,362,I cannot login to my account,Delivery,Critical,Positive,Refund
+198,293,The product is not working properly,Technical,High,Negative,Refund
+199,321,I cannot login to my account,Billing,Critical,Negative,Information
+200,419,I am unhappy with customer support,Technical,High,Negative,Complaint
+201,495,My payment was deducted twice,Billing,Low,Neutral,Technical Help
+202,703,I need help with my subscription,Technical,High,Neutral,Technical Help
+203,509,Application is not working,Delivery,Critical,Negative,Technical Help
+204,956,I cannot login to my account,Delivery,Low,Neutral,Complaint
+205,215,The product is not working properly,Technical,High,Neutral,Technical Help
+206,269,I am unhappy with customer support,Billing,Low,Negative,Refund
+207,115,My payment was deducted twice,Account,Critical,Positive,Refund
+208,545,My order delivery is delayed,Account,Medium,Positive,Refund
+209,554,The product is not working properly,Account,High,Positive,Information
+210,400,Please refund my payment,Account,Critical,Negative,Information
+211,449,I cannot login to my account,Account,Critical,Neutral,Information
+212,773,I cannot login to my account,Billing,Low,Positive,Complaint
+213,74,I need help with my subscription,Delivery,Low,Positive,Information
+214,542,My order delivery is delayed,Delivery,Low,Neutral,Refund
+215,949,I am unhappy with customer support,Account,High,Neutral,Refund
+216,809,Please refund my payment,Technical,Critical,Neutral,Complaint
+217,536,The product is not working properly,Billing,Low,Positive,Complaint
+218,654,My payment was deducted twice,Technical,High,Neutral,Refund
+219,794,Application is not working,Technical,Critical,Negative,Refund
+220,282,I am unhappy with customer support,Billing,Low,Negative,Complaint
+221,854,Application is not working,Delivery,Critical,Negative,Refund
+222,380,I am unhappy with customer support,Technical,Critical,Neutral,Complaint
+223,227,I am unhappy with customer support,Billing,High,Negative,Refund
+224,773,I need help with my subscription,Billing,High,Positive,Complaint
+225,690,The product is not working properly,Billing,Low,Positive,Complaint
+226,807,Application is not working,Billing,Medium,Negative,Complaint
+227,874,I need help with my subscription,Account,Medium,Negative,Information
+228,358,Application is not working,Technical,Critical,Positive,Refund
+229,707,I am unhappy with customer support,Billing,Low,Positive,Information
+230,336,My payment was deducted twice,Technical,High,Positive,Technical Help
+231,212,The product is not working properly,Billing,High,Negative,Technical Help
+232,211,The product is not working properly,Delivery,Medium,Neutral,Refund
+233,223,I am unhappy with customer support,Delivery,Medium,Positive,Information
+234,248,My payment was deducted twice,Billing,High,Negative,Information
+235,999,The product is not working properly,Billing,High,Negative,Information
+236,462,My order delivery is delayed,Billing,High,Neutral,Technical Help
+237,246,I need help with my subscription,Technical,High,Neutral,Refund
+238,104,The product is not working properly,Account,Medium,Neutral,Refund
+239,676,I cannot login to my account,Technical,Critical,Neutral,Complaint
+240,468,My payment was deducted twice,Technical,Critical,Negative,Technical Help
+241,420,My payment was deducted twice,Account,Medium,Neutral,Complaint
+242,534,Application is not working,Delivery,High,Neutral,Refund
+243,837,The product is not working properly,Billing,Low,Positive,Technical Help
+244,982,I am unhappy with customer support,Technical,High,Negative,Information
+245,420,Please refund my payment,Billing,High,Positive,Refund
+246,194,My payment was deducted twice,Technical,Critical,Positive,Refund
+247,271,I cannot login to my account,Delivery,Critical,Positive,Technical Help
+248,138,Application is not working,Account,High,Negative,Information
+249,465,Application is not working,Technical,High,Positive,Refund
+250,590,The product is not working properly,Billing,Critical,Neutral,Technical Help
+251,267,My payment was deducted twice,Technical,Medium,Negative,Information
+252,962,I need help with my subscription,Account,High,Neutral,Refund
+253,877,My order delivery is delayed,Account,Critical,Positive,Technical Help
+254,127,I need help with my subscription,Account,Medium,Positive,Technical Help
+255,826,Application is not working,Billing,Critical,Neutral,Refund
+256,208,Please refund my payment,Technical,Low,Negative,Technical Help
+257,211,I need help with my subscription,Delivery,High,Negative,Complaint
+258,750,My order delivery is delayed,Technical,Critical,Neutral,Technical Help
+259,461,My payment was deducted twice,Account,Low,Positive,Refund
+260,620,My payment was deducted twice,Billing,High,Positive,Technical Help
+261,993,My payment was deducted twice,Technical,Medium,Neutral,Complaint
+262,358,Please refund my payment,Technical,Low,Neutral,Refund
+263,671,I cannot login to my account,Technical,Low,Negative,Refund
+264,742,I am unhappy with customer support,Delivery,Critical,Positive,Refund
+265,275,Please refund my payment,Billing,Low,Positive,Technical Help
+266,707,Please refund my payment,Billing,Medium,Positive,Information
+267,381,My order delivery is delayed,Billing,Low,Negative,Technical Help
+268,732,Please refund my payment,Billing,Medium,Positive,Information
+269,558,I need help with my subscription,Billing,Critical,Positive,Technical Help
+270,262,The product is not working properly,Technical,Medium,Positive,Information
+271,81,I need help with my subscription,Account,Medium,Positive,Information
+272,15,Please refund my payment,Technical,Medium,Neutral,Refund
+273,111,My payment was deducted twice,Billing,Medium,Neutral,Technical Help
+274,539,The product is not working properly,Billing,Critical,Positive,Refund
+275,487,My payment was deducted twice,Technical,Critical,Neutral,Complaint
+276,58,I cannot login to my account,Billing,Low,Negative,Information
+277,799,My order delivery is delayed,Delivery,Critical,Negative,Complaint
+278,72,I am unhappy with customer support,Technical,Critical,Negative,Refund
+279,11,I am unhappy with customer support,Delivery,Critical,Negative,Information
+280,31,My payment was deducted twice,Billing,Critical,Positive,Complaint
+281,342,My payment was deducted twice,Billing,Critical,Positive,Technical Help
+282,92,My order delivery is delayed,Billing,Critical,Positive,Complaint
+283,96,Application is not working,Technical,Critical,Negative,Refund
+284,762,I need help with my subscription,Billing,Critical,Neutral,Complaint
+285,191,Application is not working,Billing,High,Neutral,Information
+286,762,The product is not working properly,Billing,Critical,Positive,Complaint
+287,561,Application is not working,Delivery,Low,Neutral,Information
+288,314,My order delivery is delayed,Delivery,Low,Positive,Complaint
+289,778,Please refund my payment,Account,Medium,Positive,Information
+290,148,Application is not working,Delivery,Low,Positive,Information
+291,186,My order delivery is delayed,Account,Low,Positive,Refund
+292,598,Please refund my payment,Account,Critical,Neutral,Complaint
+293,385,My payment was deducted twice,Technical,Medium,Neutral,Information
+294,324,Application is not working,Technical,Medium,Neutral,Technical Help
+295,81,I need help with my subscription,Account,Low,Negative,Complaint
+296,277,I am unhappy with customer support,Account,High,Positive,Technical Help
+297,38,I cannot login to my account,Billing,Low,Negative,Refund
+298,328,Application is not working,Technical,Critical,Negative,Technical Help
+299,776,Please refund my payment,Delivery,High,Neutral,Technical Help
+300,811,The product is not working properly,Technical,Medium,Neutral,Technical Help
+301,61,My payment was deducted twice,Account,High,Neutral,Information
+302,25,My order delivery is delayed,Delivery,Low,Negative,Refund
+303,586,My payment was deducted twice,Delivery,High,Negative,Complaint
+304,88,The product is not working properly,Account,Low,Positive,Technical Help
+305,585,My order delivery is delayed,Delivery,Medium,Positive,Information
+306,236,Please refund my payment,Account,Critical,Neutral,Technical Help
+307,968,My payment was deducted twice,Technical,Low,Positive,Technical Help
+308,327,Please refund my payment,Delivery,Medium,Positive,Refund
+309,173,Application is not working,Technical,Medium,Negative,Technical Help
+310,703,I cannot login to my account,Billing,High,Neutral,Refund
+311,900,My order delivery is delayed,Technical,Low,Positive,Refund
+312,19,The product is not working properly,Technical,High,Negative,Technical Help
+313,465,My order delivery is delayed,Billing,Low,Positive,Refund
+314,125,Please refund my payment,Billing,Critical,Positive,Refund
+315,594,Application is not working,Delivery,Medium,Positive,Complaint
+316,702,I need help with my subscription,Technical,Critical,Negative,Technical Help
+317,758,My payment was deducted twice,Delivery,Low,Negative,Information
+318,308,Application is not working,Delivery,Critical,Neutral,Technical Help
+319,251,My payment was deducted twice,Billing,Low,Negative,Information
+320,701,My order delivery is delayed,Technical,Critical,Positive,Refund
+321,741,My order delivery is delayed,Delivery,Low,Positive,Refund
+322,326,Application is not working,Account,High,Neutral,Complaint
+323,778,Please refund my payment,Technical,Low,Positive,Information
+324,825,My payment was deducted twice,Billing,High,Positive,Information
+325,781,My order delivery is delayed,Account,Critical,Neutral,Refund
+326,458,I am unhappy with customer support,Delivery,High,Neutral,Information
+327,884,The product is not working properly,Delivery,Critical,Positive,Refund
+328,98,My payment was deducted twice,Technical,High,Negative,Refund
+329,830,I cannot login to my account,Billing,Medium,Positive,Complaint
+330,526,I need help with my subscription,Account,Low,Positive,Technical Help
+331,145,My payment was deducted twice,Account,Low,Neutral,Information
+332,706,I am unhappy with customer support,Technical,Critical,Positive,Information
+333,653,My order delivery is delayed,Delivery,High,Positive,Complaint
+334,353,I need help with my subscription,Billing,Low,Neutral,Refund
+335,164,Application is not working,Technical,High,Positive,Refund
+336,704,The product is not working properly,Billing,Medium,Negative,Information
+337,355,My payment was deducted twice,Account,Critical,Positive,Refund
+338,63,I need help with my subscription,Technical,Medium,Positive,Information
+339,437,The product is not working properly,Billing,Low,Positive,Complaint
+340,576,My order delivery is delayed,Technical,Critical,Positive,Refund
+341,92,I cannot login to my account,Technical,Medium,Negative,Technical Help
+342,71,I am unhappy with customer support,Billing,Medium,Positive,Information
+343,970,I am unhappy with customer support,Billing,Critical,Negative,Technical Help
+344,446,I am unhappy with customer support,Technical,High,Neutral,Technical Help
+345,743,My payment was deducted twice,Account,Medium,Positive,Technical Help
+346,430,My order delivery is delayed,Account,Critical,Positive,Refund
+347,637,Application is not working,Account,Medium,Positive,Information
+348,512,My order delivery is delayed,Account,Critical,Positive,Information
+349,241,I am unhappy with customer support,Delivery,Low,Neutral,Technical Help
+350,548,I cannot login to my account,Technical,High,Positive,Complaint
+351,846,I need help with my subscription,Technical,Critical,Neutral,Refund
+352,522,The product is not working properly,Delivery,Critical,Neutral,Technical Help
+353,976,I cannot login to my account,Technical,High,Positive,Technical Help
+354,906,The product is not working properly,Delivery,High,Negative,Information
+355,485,I need help with my subscription,Billing,Medium,Negative,Refund
+356,655,My order delivery is delayed,Account,Low,Positive,Technical Help
+357,999,Application is not working,Account,Critical,Neutral,Complaint
+358,129,My order delivery is delayed,Account,High,Positive,Information
+359,55,Please refund my payment,Delivery,Critical,Negative,Complaint
+360,971,Application is not working,Technical,Low,Neutral,Technical Help
+361,864,Please refund my payment,Account,Medium,Neutral,Information
+362,589,I cannot login to my account,Billing,Critical,Negative,Information
+363,821,Please refund my payment,Billing,Low,Positive,Technical Help
+364,793,My order delivery is delayed,Billing,Medium,Neutral,Complaint
+365,3,The product is not working properly,Technical,High,Positive,Information
+366,694,Please refund my payment,Technical,Low,Negative,Information
+367,601,The product is not working properly,Billing,Critical,Neutral,Information
+368,887,My payment was deducted twice,Account,Low,Positive,Refund
+369,187,Application is not working,Technical,High,Neutral,Complaint
+370,673,Please refund my payment,Billing,Medium,Positive,Refund
+371,122,The product is not working properly,Billing,High,Negative,Technical Help
+372,5,My order delivery is delayed,Delivery,Medium,Positive,Technical Help
+373,55,My payment was deducted twice,Technical,Medium,Positive,Complaint
+374,108,I need help with my subscription,Billing,Low,Positive,Information
+375,34,My payment was deducted twice,Technical,High,Neutral,Refund
+376,247,Application is not working,Delivery,Low,Negative,Technical Help
+377,781,The product is not working properly,Billing,Low,Negative,Technical Help
+378,906,I cannot login to my account,Account,Low,Negative,Information
+379,101,Please refund my payment,Delivery,High,Neutral,Refund
+380,644,Application is not working,Billing,Medium,Neutral,Information
+381,229,I am unhappy with customer support,Technical,Low,Positive,Technical Help
+382,945,I cannot login to my account,Delivery,Low,Neutral,Complaint
+383,799,I need help with my subscription,Billing,Medium,Neutral,Refund
+384,969,The product is not working properly,Billing,Critical,Positive,Refund
+385,798,I need help with my subscription,Technical,Medium,Positive,Technical Help
+386,258,I need help with my subscription,Delivery,Low,Negative,Complaint
+387,497,I am unhappy with customer support,Technical,Low,Neutral,Technical Help
+388,574,Application is not working,Billing,Medium,Neutral,Refund
+389,690,I am unhappy with customer support,Account,Critical,Negative,Refund
+390,16,I cannot login to my account,Account,High,Positive,Complaint
+391,219,The product is not working properly,Technical,Medium,Positive,Technical Help
+392,600,My payment was deducted twice,Delivery,Critical,Negative,Information
+393,868,I need help with my subscription,Account,Critical,Negative,Technical Help
+394,21,The product is not working properly,Delivery,High,Positive,Technical Help
+395,635,Application is not working,Technical,High,Negative,Complaint
+396,92,I am unhappy with customer support,Billing,Low,Neutral,Information
+397,844,I cannot login to my account,Delivery,Low,Positive,Technical Help
+398,951,My payment was deducted twice,Technical,Medium,Neutral,Refund
+399,964,Please refund my payment,Technical,High,Positive,Refund
+400,635,My order delivery is delayed,Technical,High,Negative,Information
+401,516,Application is not working,Technical,Low,Positive,Information
+402,935,Application is not working,Delivery,Low,Positive,Information
+403,879,My order delivery is delayed,Billing,Medium,Positive,Information
+404,934,Application is not working,Delivery,Critical,Negative,Information
+405,782,The product is not working properly,Account,Critical,Negative,Complaint
+406,237,I am unhappy with customer support,Technical,High,Negative,Refund
+407,96,My payment was deducted twice,Account,Low,Positive,Information
+408,934,I need help with my subscription,Delivery,High,Positive,Technical Help
+409,518,The product is not working properly,Billing,High,Neutral,Complaint
+410,566,I am unhappy with customer support,Account,Low,Positive,Refund
+411,928,I need help with my subscription,Delivery,High,Positive,Complaint
+412,240,I am unhappy with customer support,Delivery,Low,Neutral,Information
+413,266,I cannot login to my account,Delivery,Low,Negative,Technical Help
+414,165,My order delivery is delayed,Delivery,Low,Positive,Information
+415,806,Please refund my payment,Delivery,High,Neutral,Technical Help
+416,792,I need help with my subscription,Delivery,Medium,Positive,Information
+417,67,I need help with my subscription,Billing,Low,Neutral,Complaint
+418,63,I need help with my subscription,Billing,High,Neutral,Information
+419,773,I need help with my subscription,Technical,Critical,Negative,Refund
+420,222,Application is not working,Delivery,High,Neutral,Complaint
+421,543,My payment was deducted twice,Technical,Critical,Neutral,Refund
+422,861,Please refund my payment,Account,Critical,Negative,Complaint
+423,393,My payment was deducted twice,Technical,Medium,Neutral,Information
+424,790,The product is not working properly,Delivery,Medium,Neutral,Complaint
+425,569,Please refund my payment,Billing,Critical,Neutral,Technical Help
+426,257,I cannot login to my account,Billing,Critical,Negative,Technical Help
+427,700,My order delivery is delayed,Technical,Critical,Positive,Complaint
+428,966,I am unhappy with customer support,Technical,Critical,Neutral,Technical Help
+429,709,I cannot login to my account,Account,Medium,Positive,Technical Help
+430,740,I need help with my subscription,Billing,Critical,Negative,Refund
+431,817,Please refund my payment,Delivery,Medium,Positive,Refund
+432,711,I am unhappy with customer support,Account,Medium,Neutral,Refund
+433,356,My payment was deducted twice,Technical,Critical,Positive,Technical Help
+434,761,Application is not working,Account,Critical,Neutral,Information
+435,796,My payment was deducted twice,Account,Medium,Negative,Information
+436,422,I need help with my subscription,Billing,Critical,Negative,Technical Help
+437,512,I am unhappy with customer support,Account,High,Positive,Technical Help
+438,871,Application is not working,Billing,Medium,Negative,Information
+439,151,I cannot login to my account,Delivery,Medium,Neutral,Complaint
+440,467,My order delivery is delayed,Technical,Low,Negative,Complaint
+441,180,I cannot login to my account,Delivery,Low,Positive,Refund
+442,856,I need help with my subscription,Account,Critical,Neutral,Refund
+443,992,I need help with my subscription,Billing,Critical,Positive,Refund
+444,799,Please refund my payment,Technical,High,Positive,Information
+445,275,The product is not working properly,Technical,Low,Neutral,Complaint
+446,963,Application is not working,Delivery,Low,Positive,Complaint
+447,192,My payment was deducted twice,Technical,Critical,Negative,Refund
+448,98,Please refund my payment,Technical,Critical,Neutral,Technical Help
+449,849,Application is not working,Billing,Critical,Negative,Refund
+450,890,Application is not working,Delivery,Critical,Positive,Complaint
+451,826,Application is not working,Delivery,Medium,Neutral,Refund
+452,910,I am unhappy with customer support,Billing,Low,Neutral,Complaint
+453,214,I cannot login to my account,Delivery,Critical,Positive,Information
+454,939,Please refund my payment,Delivery,Medium,Positive,Technical Help
+455,164,Please refund my payment,Delivery,Critical,Positive,Refund
+456,553,My order delivery is delayed,Billing,Critical,Neutral,Information
+457,63,I cannot login to my account,Account,High,Positive,Complaint
+458,756,My order delivery is delayed,Technical,Critical,Negative,Complaint
+459,777,I need help with my subscription,Technical,Low,Positive,Refund
+460,842,The product is not working properly,Technical,High,Negative,Refund
+461,306,The product is not working properly,Billing,Medium,Neutral,Technical Help
+462,464,The product is not working properly,Account,Medium,Neutral,Complaint
+463,567,Please refund my payment,Account,Medium,Negative,Technical Help
+464,272,I am unhappy with customer support,Billing,Critical,Negative,Refund
+465,518,The product is not working properly,Account,Low,Neutral,Technical Help
+466,373,The product is not working properly,Billing,Medium,Positive,Refund
+467,682,Application is not working,Technical,Low,Positive,Complaint
+468,791,Application is not working,Account,High,Positive,Refund
+469,287,Please refund my payment,Billing,Medium,Positive,Complaint
+470,357,My order delivery is delayed,Technical,Medium,Positive,Refund
+471,981,I cannot login to my account,Technical,High,Positive,Refund
+472,158,I am unhappy with customer support,Account,High,Positive,Refund
+473,634,My order delivery is delayed,Account,High,Neutral,Refund
+474,232,The product is not working properly,Account,Medium,Negative,Complaint
+475,774,My order delivery is delayed,Technical,Medium,Neutral,Complaint
+476,404,I cannot login to my account,Delivery,Medium,Positive,Refund
+477,356,My order delivery is delayed,Billing,Medium,Neutral,Information
+478,93,I cannot login to my account,Billing,Critical,Neutral,Technical Help
+479,321,I cannot login to my account,Billing,Low,Positive,Complaint
+480,991,I need help with my subscription,Delivery,Medium,Positive,Technical Help
+481,471,Please refund my payment,Account,High,Positive,Refund
+482,929,My payment was deducted twice,Delivery,Medium,Negative,Information
+483,657,Application is not working,Technical,Critical,Neutral,Refund
+484,601,I cannot login to my account,Technical,Critical,Neutral,Refund
+485,720,My order delivery is delayed,Billing,Critical,Neutral,Complaint
+486,740,The product is not working properly,Technical,Critical,Neutral,Technical Help
+487,327,I cannot login to my account,Delivery,High,Neutral,Refund
+488,919,I cannot login to my account,Billing,Critical,Positive,Technical Help
+489,829,My order delivery is delayed,Billing,Low,Negative,Complaint
+490,676,Please refund my payment,Account,Medium,Neutral,Refund
+491,196,I cannot login to my account,Billing,Low,Neutral,Complaint
+492,881,I am unhappy with customer support,Account,Low,Neutral,Refund
+493,278,My order delivery is delayed,Technical,Low,Negative,Refund
+494,307,My order delivery is delayed,Billing,Critical,Neutral,Technical Help
+495,654,I cannot login to my account,Account,Critical,Negative,Complaint
+496,384,Please refund my payment,Technical,Medium,Positive,Complaint
+497,726,Please refund my payment,Account,Low,Negative,Complaint
+498,754,My payment was deducted twice,Account,Critical,Neutral,Refund
+499,442,I need help with my subscription,Delivery,Medium,Positive,Complaint
+500,776,I cannot login to my account,Delivery,High,Positive,Information
+501,894,My payment was deducted twice,Technical,High,Neutral,Information
+502,984,The product is not working properly,Account,Low,Negative,Information
+503,652,I am unhappy with customer support,Technical,Medium,Neutral,Technical Help
+504,728,I need help with my subscription,Technical,Critical,Positive,Refund
+505,758,Please refund my payment,Delivery,Critical,Positive,Complaint
+506,372,Please refund my payment,Technical,High,Negative,Information
+507,83,The product is not working properly,Technical,Medium,Positive,Complaint
+508,891,I am unhappy with customer support,Billing,Low,Negative,Complaint
+509,362,The product is not working properly,Technical,High,Neutral,Complaint
+510,566,The product is not working properly,Technical,High,Positive,Refund
+511,93,I cannot login to my account,Technical,Medium,Neutral,Refund
+512,295,I cannot login to my account,Billing,Low,Negative,Technical Help
+513,404,I cannot login to my account,Delivery,Low,Positive,Technical Help
+514,409,My payment was deducted twice,Account,High,Positive,Information
+515,441,My order delivery is delayed,Technical,Low,Neutral,Information
+516,663,My payment was deducted twice,Billing,Medium,Negative,Refund
+517,52,Application is not working,Technical,Medium,Neutral,Complaint
+518,552,I cannot login to my account,Technical,Medium,Neutral,Technical Help
+519,96,Application is not working,Technical,Critical,Positive,Refund
+520,430,My payment was deducted twice,Technical,Critical,Neutral,Refund
+521,329,The product is not working properly,Account,Critical,Positive,Technical Help
+522,851,My payment was deducted twice,Delivery,Critical,Positive,Technical Help
+523,289,My order delivery is delayed,Account,Low,Positive,Information
+524,234,I need help with my subscription,Technical,Medium,Neutral,Technical Help
+525,93,I need help with my subscription,Delivery,Medium,Positive,Refund
+526,211,My order delivery is delayed,Delivery,Low,Positive,Information
+527,290,Application is not working,Delivery,High,Positive,Complaint
+528,733,Application is not working,Delivery,High,Neutral,Information
+529,120,My order delivery is delayed,Delivery,Medium,Neutral,Technical Help
+530,675,The product is not working properly,Account,Critical,Neutral,Refund
+531,433,My order delivery is delayed,Account,High,Positive,Refund
+532,839,Please refund my payment,Delivery,Low,Neutral,Information
+533,879,I am unhappy with customer support,Billing,Critical,Positive,Refund
+534,856,I need help with my subscription,Technical,Medium,Neutral,Complaint
+535,43,I cannot login to my account,Account,Medium,Neutral,Information
+536,274,Please refund my payment,Billing,Critical,Positive,Complaint
+537,276,I am unhappy with customer support,Delivery,High,Positive,Technical Help
+538,587,Please refund my payment,Delivery,Low,Positive,Information
+539,896,Please refund my payment,Account,Medium,Neutral,Complaint
+540,429,My payment was deducted twice,Account,Critical,Positive,Complaint
+541,529,The product is not working properly,Account,Low,Negative,Refund
+542,981,My payment was deducted twice,Account,Medium,Negative,Information
+543,641,I am unhappy with customer support,Delivery,High,Positive,Refund
+544,401,Please refund my payment,Technical,High,Negative,Refund
+545,856,My payment was deducted twice,Technical,Critical,Negative,Refund
+546,269,The product is not working properly,Billing,High,Neutral,Technical Help
+547,755,Application is not working,Account,Medium,Neutral,Information
+548,283,My order delivery is delayed,Delivery,Low,Neutral,Technical Help
+549,85,I need help with my subscription,Account,Critical,Neutral,Technical Help
+550,870,I need help with my subscription,Technical,Critical,Positive,Technical Help
+551,567,Application is not working,Account,High,Negative,Refund
+552,532,I am unhappy with customer support,Billing,Low,Positive,Technical Help
+553,487,I cannot login to my account,Billing,Low,Negative,Information
+554,343,My payment was deducted twice,Delivery,Critical,Positive,Information
+555,1000,My order delivery is delayed,Account,Critical,Neutral,Refund
+556,346,My payment was deducted twice,Technical,Medium,Neutral,Information
+557,937,The product is not working properly,Technical,Medium,Positive,Technical Help
+558,495,I need help with my subscription,Technical,Low,Neutral,Technical Help
+559,718,Application is not working,Technical,Medium,Negative,Complaint
+560,431,The product is not working properly,Delivery,High,Positive,Refund
+561,790,I need help with my subscription,Delivery,High,Positive,Information
+562,693,My payment was deducted twice,Delivery,Critical,Positive,Technical Help
+563,210,Please refund my payment,Technical,Critical,Neutral,Refund
+564,760,I am unhappy with customer support,Account,Low,Negative,Information
+565,585,I cannot login to my account,Technical,Low,Negative,Technical Help
+566,61,Please refund my payment,Delivery,Low,Negative,Technical Help
+567,700,I need help with my subscription,Billing,Critical,Neutral,Complaint
+568,192,My payment was deducted twice,Billing,Critical,Positive,Refund
+569,486,My order delivery is delayed,Technical,Low,Negative,Complaint
+570,503,Application is not working,Technical,Critical,Negative,Information
+571,989,My order delivery is delayed,Technical,Critical,Positive,Technical Help
+572,756,My payment was deducted twice,Delivery,High,Negative,Information
+573,176,The product is not working properly,Account,Medium,Positive,Complaint
+574,736,My order delivery is delayed,Billing,Medium,Neutral,Information
+575,704,My payment was deducted twice,Billing,High,Neutral,Technical Help
+576,461,My payment was deducted twice,Delivery,Medium,Positive,Information
+577,840,I need help with my subscription,Technical,Low,Neutral,Information
+578,622,I cannot login to my account,Account,Medium,Negative,Information
+579,675,My order delivery is delayed,Billing,Medium,Negative,Refund
+580,478,Application is not working,Delivery,Critical,Negative,Refund
+581,396,The product is not working properly,Account,Medium,Negative,Refund
+582,352,My payment was deducted twice,Billing,Critical,Negative,Information
+583,904,I cannot login to my account,Billing,High,Positive,Complaint
+584,963,I need help with my subscription,Billing,Low,Neutral,Refund
+585,960,I cannot login to my account,Delivery,High,Positive,Technical Help
+586,901,My payment was deducted twice,Technical,Low,Negative,Refund
+587,531,Application is not working,Delivery,Medium,Neutral,Complaint
+588,542,I cannot login to my account,Delivery,Medium,Negative,Information
+589,853,Please refund my payment,Account,Low,Negative,Refund
+590,469,I cannot login to my account,Account,Medium,Negative,Technical Help
+591,647,Please refund my payment,Billing,Low,Neutral,Refund
+592,434,Application is not working,Delivery,Low,Positive,Technical Help
+593,416,The product is not working properly,Technical,Low,Negative,Refund
+594,544,I cannot login to my account,Billing,Medium,Negative,Refund
+595,468,My payment was deducted twice,Technical,Critical,Positive,Information
+596,288,Please refund my payment,Technical,High,Negative,Technical Help
+597,646,I cannot login to my account,Account,High,Negative,Technical Help
+598,922,My payment was deducted twice,Billing,Medium,Positive,Information
+599,830,I cannot login to my account,Account,Medium,Negative,Information
+600,221,The product is not working properly,Billing,Low,Positive,Complaint
+601,470,I am unhappy with customer support,Technical,Low,Positive,Information
+602,584,I need help with my subscription,Delivery,Low,Positive,Technical Help
+603,665,I need help with my subscription,Billing,Medium,Neutral,Complaint
+604,385,I am unhappy with customer support,Technical,High,Positive,Information
+605,364,My order delivery is delayed,Delivery,High,Negative,Refund
+606,717,I need help with my subscription,Account,High,Negative,Refund
+607,995,My order delivery is delayed,Delivery,High,Negative,Complaint
+608,122,I am unhappy with customer support,Delivery,Critical,Positive,Information
+609,284,The product is not working properly,Delivery,Medium,Positive,Complaint
+610,237,The product is not working properly,Billing,Critical,Neutral,Technical Help
+611,619,The product is not working properly,Account,Low,Positive,Information
+612,596,Please refund my payment,Delivery,Medium,Positive,Refund
+613,975,Please refund my payment,Technical,Critical,Positive,Complaint
+614,985,The product is not working properly,Technical,Low,Neutral,Technical Help
+615,408,Application is not working,Delivery,Critical,Positive,Complaint
+616,914,I am unhappy with customer support,Delivery,Medium,Negative,Complaint
+617,221,I am unhappy with customer support,Delivery,Critical,Negative,Technical Help
+618,728,I need help with my subscription,Delivery,Medium,Neutral,Technical Help
+619,13,Please refund my payment,Billing,Medium,Neutral,Complaint
+620,51,Please refund my payment,Technical,Low,Neutral,Complaint
+621,618,My order delivery is delayed,Billing,Medium,Positive,Technical Help
+622,11,My payment was deducted twice,Billing,Low,Neutral,Information
+623,51,I need help with my subscription,Delivery,Medium,Negative,Refund
+624,980,Please refund my payment,Technical,Low,Neutral,Refund
+625,223,Please refund my payment,Billing,Low,Positive,Technical Help
+626,330,I cannot login to my account,Delivery,Medium,Positive,Technical Help
+627,660,I am unhappy with customer support,Delivery,High,Positive,Complaint
+628,304,My payment was deducted twice,Account,Medium,Positive,Complaint
+629,240,I am unhappy with customer support,Technical,Low,Negative,Technical Help
+630,437,The product is not working properly,Billing,High,Negative,Technical Help
+631,129,My payment was deducted twice,Account,Critical,Negative,Complaint
+632,901,My payment was deducted twice,Billing,Critical,Negative,Information
+633,252,My payment was deducted twice,Delivery,Critical,Neutral,Refund
+634,959,The product is not working properly,Account,Critical,Positive,Information
+635,870,My payment was deducted twice,Account,Medium,Neutral,Technical Help
+636,264,Application is not working,Technical,High,Positive,Refund
+637,673,My order delivery is delayed,Delivery,High,Neutral,Refund
+638,14,My payment was deducted twice,Delivery,Critical,Neutral,Complaint
+639,658,I cannot login to my account,Billing,Critical,Neutral,Refund
+640,232,The product is not working properly,Billing,Medium,Positive,Complaint
+641,712,I am unhappy with customer support,Billing,Medium,Negative,Technical Help
+642,199,My order delivery is delayed,Delivery,Low,Positive,Information
+643,750,I cannot login to my account,Account,High,Neutral,Technical Help
+644,294,My payment was deducted twice,Account,Critical,Neutral,Refund
+645,455,The product is not working properly,Technical,Medium,Neutral,Refund
+646,946,My payment was deducted twice,Delivery,Critical,Neutral,Refund
+647,797,Application is not working,Delivery,Low,Negative,Information
+648,92,I need help with my subscription,Technical,Medium,Negative,Information
+649,81,Please refund my payment,Account,Critical,Positive,Information
+650,38,Application is not working,Account,Low,Neutral,Information
+651,558,Application is not working,Billing,High,Neutral,Information
+652,278,The product is not working properly,Account,Medium,Negative,Refund
+653,944,The product is not working properly,Billing,Critical,Neutral,Refund
+654,52,Please refund my payment,Billing,Medium,Positive,Information
+655,327,Please refund my payment,Billing,High,Positive,Complaint
+656,619,I cannot login to my account,Technical,Low,Negative,Refund
+657,698,My order delivery is delayed,Delivery,Critical,Positive,Refund
+658,245,I am unhappy with customer support,Delivery,High,Negative,Refund
+659,676,I need help with my subscription,Billing,Medium,Neutral,Information
+660,162,I am unhappy with customer support,Billing,Critical,Neutral,Technical Help
+661,727,My order delivery is delayed,Technical,Medium,Neutral,Technical Help
+662,136,My order delivery is delayed,Billing,Medium,Negative,Technical Help
+663,308,Please refund my payment,Billing,Low,Neutral,Technical Help
+664,44,I need help with my subscription,Billing,Medium,Positive,Refund
+665,614,Application is not working,Account,Medium,Positive,Refund
+666,205,I cannot login to my account,Delivery,Critical,Positive,Refund
+667,344,Please refund my payment,Account,Low,Neutral,Complaint
+668,820,The product is not working properly,Technical,Medium,Negative,Refund
+669,115,The product is not working properly,Billing,High,Neutral,Complaint
+670,151,My payment was deducted twice,Account,Medium,Negative,Technical Help
+671,695,My payment was deducted twice,Delivery,Critical,Neutral,Information
+672,729,Please refund my payment,Account,Critical,Negative,Refund
+673,885,I cannot login to my account,Technical,Low,Neutral,Refund
+674,297,The product is not working properly,Billing,High,Negative,Complaint
+675,591,Please refund my payment,Delivery,Critical,Neutral,Technical Help
+676,136,The product is not working properly,Technical,Medium,Neutral,Technical Help
+677,945,My payment was deducted twice,Account,Medium,Positive,Complaint
+678,768,The product is not working properly,Billing,High,Positive,Complaint
+679,383,I need help with my subscription,Delivery,Low,Positive,Technical Help
+680,530,The product is not working properly,Billing,High,Positive,Technical Help
+681,243,My payment was deducted twice,Delivery,Critical,Positive,Technical Help
+682,850,My payment was deducted twice,Account,Low,Positive,Refund
+683,663,The product is not working properly,Account,Low,Negative,Refund
+684,12,My order delivery is delayed,Billing,Low,Positive,Refund
+685,825,My order delivery is delayed,Billing,Medium,Neutral,Complaint
+686,24,Please refund my payment,Account,Medium,Negative,Complaint
+687,786,I need help with my subscription,Account,Critical,Negative,Information
+688,237,Application is not working,Technical,Critical,Positive,Refund
+689,639,The product is not working properly,Billing,Medium,Neutral,Information
+690,940,I need help with my subscription,Account,High,Neutral,Information
+691,646,I cannot login to my account,Billing,High,Neutral,Information
+692,711,Please refund my payment,Account,Medium,Negative,Refund
+693,128,My payment was deducted twice,Billing,Critical,Neutral,Information
+694,543,My order delivery is delayed,Account,High,Neutral,Technical Help
+695,416,I cannot login to my account,Technical,High,Positive,Refund
+696,506,I need help with my subscription,Billing,High,Negative,Technical Help
+697,390,My payment was deducted twice,Technical,Critical,Positive,Technical Help
+698,861,I cannot login to my account,Account,Critical,Positive,Technical Help
+699,11,Please refund my payment,Delivery,Medium,Neutral,Technical Help
+700,17,I cannot login to my account,Technical,High,Positive,Information
+701,517,I am unhappy with customer support,Billing,Low,Neutral,Complaint
+702,698,My payment was deducted twice,Billing,Critical,Positive,Refund
+703,434,I need help with my subscription,Billing,High,Neutral,Refund
+704,356,I need help with my subscription,Billing,High,Positive,Complaint
+705,262,Please refund my payment,Billing,Medium,Positive,Information
+706,315,I need help with my subscription,Account,Low,Negative,Technical Help
+707,992,Please refund my payment,Account,Medium,Positive,Information
+708,712,I need help with my subscription,Billing,High,Negative,Technical Help
+709,127,Application is not working,Delivery,Critical,Negative,Information
+710,868,The product is not working properly,Technical,Critical,Neutral,Technical Help
+711,907,Application is not working,Technical,Medium,Neutral,Technical Help
+712,271,I need help with my subscription,Delivery,Low,Neutral,Technical Help
+713,51,I cannot login to my account,Technical,Critical,Neutral,Refund
+714,556,Please refund my payment,Technical,Low,Negative,Refund
+715,578,I cannot login to my account,Technical,Low,Negative,Information
+716,443,I need help with my subscription,Technical,Medium,Positive,Complaint
+717,707,I need help with my subscription,Technical,Medium,Positive,Technical Help
+718,297,Please refund my payment,Billing,Medium,Negative,Complaint
+719,330,My order delivery is delayed,Technical,Critical,Neutral,Technical Help
+720,633,I cannot login to my account,Account,Medium,Neutral,Technical Help
+721,941,My order delivery is delayed,Technical,Medium,Negative,Information
+722,668,I cannot login to my account,Billing,Medium,Positive,Complaint
+723,23,Application is not working,Account,Low,Positive,Technical Help
+724,632,My order delivery is delayed,Technical,Medium,Negative,Information
+725,301,I cannot login to my account,Technical,High,Neutral,Refund
+726,620,I cannot login to my account,Billing,Critical,Neutral,Information
+727,883,Application is not working,Account,High,Negative,Information
+728,130,The product is not working properly,Billing,Critical,Neutral,Technical Help
+729,583,Application is not working,Technical,Medium,Positive,Refund
+730,4,The product is not working properly,Account,Medium,Positive,Complaint
+731,189,The product is not working properly,Technical,Medium,Neutral,Technical Help
+732,479,I need help with my subscription,Technical,Medium,Positive,Technical Help
+733,908,My payment was deducted twice,Delivery,Critical,Neutral,Technical Help
+734,29,I need help with my subscription,Billing,Medium,Negative,Information
+735,54,My order delivery is delayed,Delivery,Low,Neutral,Information
+736,174,Please refund my payment,Technical,High,Positive,Refund
+737,656,I need help with my subscription,Account,Low,Positive,Technical Help
+738,277,My payment was deducted twice,Delivery,Critical,Neutral,Complaint
+739,439,I need help with my subscription,Delivery,Medium,Neutral,Refund
+740,863,The product is not working properly,Technical,Low,Positive,Complaint
+741,724,The product is not working properly,Technical,High,Negative,Technical Help
+742,905,Please refund my payment,Delivery,Low,Neutral,Technical Help
+743,274,I am unhappy with customer support,Delivery,Medium,Positive,Complaint
+744,602,I need help with my subscription,Account,Low,Neutral,Technical Help
+745,36,I am unhappy with customer support,Account,Low,Neutral,Complaint
+746,147,The product is not working properly,Delivery,High,Positive,Complaint
+747,135,My order delivery is delayed,Account,Critical,Positive,Complaint
+748,104,I cannot login to my account,Billing,Low,Neutral,Information
+749,576,I am unhappy with customer support,Technical,High,Positive,Refund
+750,717,Application is not working,Technical,Critical,Neutral,Complaint
+751,141,My order delivery is delayed,Account,Critical,Neutral,Complaint
+752,847,I cannot login to my account,Account,Critical,Negative,Technical Help
+753,765,I need help with my subscription,Billing,Medium,Positive,Complaint
+754,462,I need help with my subscription,Billing,High,Negative,Information
+755,70,The product is not working properly,Billing,Critical,Negative,Refund
+756,749,My order delivery is delayed,Account,High,Neutral,Information
+757,479,Please refund my payment,Delivery,Low,Negative,Information
+758,528,The product is not working properly,Delivery,High,Negative,Technical Help
+759,198,My order delivery is delayed,Billing,Critical,Positive,Complaint
+760,405,Application is not working,Billing,Low,Negative,Complaint
+761,428,Application is not working,Delivery,Critical,Positive,Refund
+762,102,The product is not working properly,Account,High,Neutral,Technical Help
+763,701,The product is not working properly,Account,High,Neutral,Technical Help
+764,331,I am unhappy with customer support,Account,Critical,Neutral,Refund
+765,990,I cannot login to my account,Account,Critical,Neutral,Information
+766,6,My payment was deducted twice,Billing,Critical,Negative,Technical Help
+767,346,The product is not working properly,Technical,High,Negative,Refund
+768,366,Application is not working,Delivery,Critical,Neutral,Information
+769,333,Application is not working,Technical,Medium,Neutral,Information
+770,267,Application is not working,Delivery,High,Positive,Complaint
+771,821,My order delivery is delayed,Technical,Critical,Negative,Technical Help
+772,18,My order delivery is delayed,Account,Critical,Positive,Refund
+773,464,My payment was deducted twice,Technical,Critical,Positive,Refund
+774,904,Please refund my payment,Account,Medium,Positive,Technical Help
+775,63,I cannot login to my account,Billing,High,Negative,Refund
+776,554,My order delivery is delayed,Billing,High,Negative,Refund
+777,218,Please refund my payment,Billing,Critical,Negative,Refund
+778,844,I need help with my subscription,Delivery,Critical,Positive,Information
+779,345,I cannot login to my account,Account,Low,Positive,Information
+780,399,Please refund my payment,Billing,High,Neutral,Refund
+781,476,My order delivery is delayed,Account,Critical,Negative,Technical Help
+782,307,My payment was deducted twice,Account,Critical,Negative,Complaint
+783,587,Please refund my payment,Billing,High,Negative,Refund
+784,144,The product is not working properly,Billing,Medium,Negative,Information
+785,277,I cannot login to my account,Billing,Medium,Positive,Information
+786,934,I cannot login to my account,Account,High,Negative,Refund
+787,480,My order delivery is delayed,Account,Medium,Positive,Complaint
+788,99,I need help with my subscription,Delivery,Critical,Neutral,Technical Help
+789,472,I am unhappy with customer support,Account,Low,Negative,Information
+790,69,The product is not working properly,Account,Medium,Positive,Refund
+791,513,I cannot login to my account,Account,Critical,Negative,Information
+792,109,The product is not working properly,Technical,Medium,Negative,Complaint
+793,173,The product is not working properly,Billing,High,Negative,Technical Help
+794,734,Please refund my payment,Technical,Critical,Neutral,Technical Help
+795,300,My order delivery is delayed,Billing,Critical,Positive,Refund
+796,394,The product is not working properly,Technical,Medium,Negative,Refund
+797,381,Application is not working,Billing,Critical,Negative,Complaint
+798,302,I cannot login to my account,Delivery,High,Neutral,Information
+799,425,My payment was deducted twice,Delivery,Medium,Positive,Complaint
+800,472,I cannot login to my account,Technical,Critical,Positive,Technical Help
+801,640,My payment was deducted twice,Technical,Medium,Positive,Technical Help
+802,696,My payment was deducted twice,Billing,Critical,Neutral,Information
+803,894,I need help with my subscription,Billing,High,Neutral,Technical Help
+804,595,I am unhappy with customer support,Account,Low,Negative,Technical Help
+805,431,I need help with my subscription,Account,High,Positive,Refund
+806,839,My payment was deducted twice,Delivery,Medium,Neutral,Refund
+807,362,Application is not working,Account,Critical,Negative,Refund
+808,572,Please refund my payment,Account,Critical,Positive,Technical Help
+809,847,My order delivery is delayed,Account,Critical,Neutral,Complaint
+810,538,My payment was deducted twice,Technical,Low,Negative,Technical Help
+811,409,Application is not working,Technical,Medium,Negative,Technical Help
+812,698,Application is not working,Technical,Low,Negative,Refund
+813,648,I am unhappy with customer support,Billing,Low,Positive,Technical Help
+814,868,Application is not working,Technical,Low,Negative,Technical Help
+815,8,The product is not working properly,Delivery,Low,Positive,Refund
+816,466,I cannot login to my account,Technical,Critical,Positive,Complaint
+817,397,My order delivery is delayed,Technical,High,Negative,Technical Help
+818,678,Please refund my payment,Delivery,Low,Positive,Information
+819,46,The product is not working properly,Delivery,High,Neutral,Technical Help
+820,883,My order delivery is delayed,Technical,High,Neutral,Technical Help
+821,14,I need help with my subscription,Delivery,Medium,Negative,Refund
+822,785,I cannot login to my account,Technical,Low,Neutral,Information
+823,349,My payment was deducted twice,Account,Critical,Negative,Refund
+824,367,I cannot login to my account,Billing,Critical,Negative,Complaint
+825,529,Please refund my payment,Account,High,Positive,Information
+826,377,My order delivery is delayed,Billing,Low,Neutral,Refund
+827,316,I need help with my subscription,Billing,Low,Positive,Complaint
+828,664,I am unhappy with customer support,Billing,Medium,Neutral,Technical Help
+829,117,I am unhappy with customer support,Delivery,Low,Negative,Refund
+830,597,I need help with my subscription,Delivery,Critical,Negative,Refund
+831,895,I cannot login to my account,Technical,High,Negative,Information
+832,366,The product is not working properly,Account,High,Neutral,Technical Help
+833,589,Please refund my payment,Billing,Medium,Neutral,Technical Help
+834,977,Please refund my payment,Billing,Low,Neutral,Complaint
+835,961,I cannot login to my account,Account,Critical,Positive,Technical Help
+836,519,My order delivery is delayed,Billing,High,Negative,Technical Help
+837,375,I need help with my subscription,Technical,Medium,Negative,Technical Help
+838,240,Application is not working,Delivery,Medium,Negative,Refund
+839,140,Application is not working,Account,High,Negative,Information
+840,658,I cannot login to my account,Technical,Medium,Positive,Information
+841,93,The product is not working properly,Account,Low,Negative,Information
+842,642,Please refund my payment,Technical,Critical,Neutral,Refund
+843,970,I need help with my subscription,Technical,High,Neutral,Technical Help
+844,867,I need help with my subscription,Account,Critical,Positive,Refund
+845,354,I am unhappy with customer support,Account,Low,Negative,Technical Help
+846,275,Application is not working,Delivery,Low,Neutral,Refund
+847,345,My payment was deducted twice,Technical,Medium,Positive,Refund
+848,415,Application is not working,Account,Low,Positive,Information
+849,858,Please refund my payment,Delivery,Critical,Negative,Refund
+850,723,Please refund my payment,Technical,Critical,Neutral,Information
+851,27,I cannot login to my account,Technical,Critical,Neutral,Complaint
+852,995,My order delivery is delayed,Billing,Medium,Neutral,Information
+853,993,My payment was deducted twice,Delivery,Medium,Positive,Complaint
+854,426,The product is not working properly,Delivery,Critical,Positive,Technical Help
+855,426,The product is not working properly,Delivery,Low,Positive,Complaint
+856,321,The product is not working properly,Technical,High,Positive,Refund
+857,138,I cannot login to my account,Technical,Medium,Neutral,Refund
+858,75,My order delivery is delayed,Delivery,Critical,Negative,Complaint
+859,913,The product is not working properly,Delivery,High,Negative,Refund
+860,97,I need help with my subscription,Delivery,Low,Neutral,Complaint
+861,651,Please refund my payment,Account,Critical,Positive,Information
+862,301,My payment was deducted twice,Technical,Medium,Positive,Information
+863,65,I need help with my subscription,Account,Critical,Neutral,Technical Help
+864,903,Please refund my payment,Technical,Critical,Positive,Refund
+865,563,The product is not working properly,Technical,Critical,Positive,Technical Help
+866,224,Application is not working,Account,Critical,Negative,Information
+867,365,I cannot login to my account,Technical,Critical,Negative,Technical Help
+868,385,Please refund my payment,Billing,High,Negative,Refund
+869,27,My order delivery is delayed,Account,Low,Positive,Information
+870,352,Application is not working,Technical,High,Neutral,Information
+871,897,The product is not working properly,Delivery,Medium,Positive,Complaint
+872,587,My payment was deducted twice,Account,Critical,Positive,Complaint
+873,68,Please refund my payment,Account,High,Neutral,Refund
+874,383,I need help with my subscription,Account,Medium,Positive,Information
+875,96,Application is not working,Account,Critical,Negative,Technical Help
+876,604,I am unhappy with customer support,Technical,Low,Positive,Refund
+877,297,My payment was deducted twice,Account,High,Positive,Technical Help
+878,508,The product is not working properly,Delivery,Low,Negative,Complaint
+879,54,I am unhappy with customer support,Billing,Low,Positive,Technical Help
+880,989,My order delivery is delayed,Billing,High,Positive,Refund
+881,333,Application is not working,Billing,High,Positive,Technical Help
+882,493,The product is not working properly,Technical,Low,Positive,Technical Help
+883,818,Application is not working,Delivery,Low,Positive,Technical Help
+884,647,I am unhappy with customer support,Delivery,High,Positive,Information
+885,780,I need help with my subscription,Billing,Critical,Negative,Refund
+886,147,The product is not working properly,Technical,Medium,Negative,Refund
+887,382,Please refund my payment,Technical,Medium,Positive,Technical Help
+888,35,My payment was deducted twice,Technical,Medium,Positive,Complaint
+889,982,The product is not working properly,Account,High,Negative,Refund
+890,692,I am unhappy with customer support,Technical,Medium,Neutral,Refund
+891,99,Please refund my payment,Technical,Low,Neutral,Technical Help
+892,492,My payment was deducted twice,Billing,High,Positive,Information
+893,328,I cannot login to my account,Billing,Low,Neutral,Technical Help
+894,915,My order delivery is delayed,Technical,Medium,Positive,Complaint
+895,874,I cannot login to my account,Account,Low,Positive,Information
+896,238,I cannot login to my account,Technical,Medium,Positive,Information
+897,387,I cannot login to my account,Billing,Low,Negative,Refund
+898,871,Application is not working,Billing,Medium,Neutral,Information
+899,215,My order delivery is delayed,Billing,Medium,Positive,Complaint
+900,373,I cannot login to my account,Delivery,Low,Positive,Complaint
+901,250,Please refund my payment,Account,Critical,Negative,Information
+902,342,I cannot login to my account,Technical,High,Positive,Technical Help
+903,306,Please refund my payment,Delivery,Critical,Positive,Complaint
+904,271,The product is not working properly,Delivery,Medium,Neutral,Complaint
+905,764,My payment was deducted twice,Account,Medium,Neutral,Technical Help
+906,652,I need help with my subscription,Technical,High,Negative,Information
+907,182,I need help with my subscription,Technical,High,Neutral,Refund
+908,343,I cannot login to my account,Delivery,Critical,Neutral,Information
+909,577,Application is not working,Account,Critical,Neutral,Complaint
+910,379,My order delivery is delayed,Billing,Critical,Neutral,Information
+911,108,Please refund my payment,Delivery,High,Positive,Complaint
+912,415,I am unhappy with customer support,Technical,High,Neutral,Information
+913,946,The product is not working properly,Delivery,High,Negative,Complaint
+914,347,My order delivery is delayed,Delivery,Medium,Negative,Information
+915,766,My order delivery is delayed,Technical,High,Positive,Technical Help
+916,506,I cannot login to my account,Account,Low,Neutral,Technical Help
+917,84,I cannot login to my account,Delivery,Critical,Positive,Complaint
+918,332,Please refund my payment,Technical,High,Neutral,Information
+919,513,The product is not working properly,Technical,Low,Neutral,Refund
+920,403,I cannot login to my account,Account,Critical,Negative,Complaint
+921,631,Application is not working,Delivery,Low,Neutral,Complaint
+922,690,Application is not working,Billing,Critical,Negative,Complaint
+923,712,I need help with my subscription,Billing,Low,Positive,Refund
+924,510,My order delivery is delayed,Delivery,Medium,Neutral,Refund
+925,483,I cannot login to my account,Billing,Low,Neutral,Technical Help
+926,835,I need help with my subscription,Billing,Medium,Neutral,Information
+927,588,My order delivery is delayed,Billing,Medium,Positive,Information
+928,408,My order delivery is delayed,Account,Critical,Neutral,Complaint
+929,332,Please refund my payment,Technical,Medium,Neutral,Information
+930,353,The product is not working properly,Technical,Medium,Negative,Refund
+931,472,I cannot login to my account,Account,Low,Positive,Technical Help
+932,841,Please refund my payment,Billing,Low,Positive,Technical Help
+933,720,The product is not working properly,Account,Critical,Positive,Technical Help
+934,463,My payment was deducted twice,Delivery,Medium,Positive,Information
+935,226,Application is not working,Billing,Low,Neutral,Refund
+936,174,I am unhappy with customer support,Billing,Low,Neutral,Complaint
+937,582,Please refund my payment,Billing,Low,Positive,Complaint
+938,238,Please refund my payment,Account,Medium,Neutral,Technical Help
+939,854,I need help with my subscription,Technical,High,Negative,Refund
+940,289,My payment was deducted twice,Account,Low,Negative,Refund
+941,978,Application is not working,Delivery,Critical,Negative,Complaint
+942,39,Application is not working,Account,Low,Positive,Technical Help
+943,11,Please refund my payment,Billing,Low,Positive,Information
+944,672,I cannot login to my account,Billing,Medium,Negative,Technical Help
+945,874,The product is not working properly,Billing,Critical,Negative,Refund
+946,766,Application is not working,Billing,Medium,Neutral,Complaint
+947,125,My order delivery is delayed,Account,High,Neutral,Information
+948,910,I cannot login to my account,Billing,Medium,Neutral,Complaint
+949,77,The product is not working properly,Billing,Critical,Negative,Refund
+950,498,Application is not working,Technical,Critical,Positive,Refund
+951,332,I need help with my subscription,Billing,Low,Neutral,Refund
+952,209,I cannot login to my account,Billing,High,Positive,Complaint
+953,311,I need help with my subscription,Billing,Medium,Negative,Refund
+954,297,Application is not working,Billing,Medium,Negative,Technical Help
+955,872,Please refund my payment,Account,Medium,Neutral,Refund
+956,792,My order delivery is delayed,Delivery,Critical,Negative,Information
+957,503,The product is not working properly,Account,Critical,Positive,Refund
+958,245,Application is not working,Billing,Critical,Neutral,Refund
+959,674,The product is not working properly,Billing,High,Positive,Complaint
+960,657,I cannot login to my account,Billing,High,Neutral,Refund
+961,78,My order delivery is delayed,Billing,High,Positive,Information
+962,53,The product is not working properly,Delivery,Medium,Neutral,Refund
+963,417,Please refund my payment,Account,High,Positive,Information
+964,180,I need help with my subscription,Account,Low,Positive,Complaint
+965,649,I am unhappy with customer support,Account,Critical,Negative,Refund
+966,957,I need help with my subscription,Account,High,Neutral,Technical Help
+967,620,Please refund my payment,Technical,Low,Positive,Information
+968,109,I am unhappy with customer support,Delivery,Critical,Neutral,Technical Help
+969,214,I am unhappy with customer support,Account,High,Positive,Complaint
+970,460,Application is not working,Delivery,Medium,Neutral,Technical Help
+971,137,I am unhappy with customer support,Delivery,High,Positive,Information
+972,392,My payment was deducted twice,Delivery,Low,Negative,Refund
+973,85,Please refund my payment,Account,Low,Positive,Refund
+974,839,The product is not working properly,Delivery,Medium,Neutral,Refund
+975,807,I need help with my subscription,Billing,Low,Positive,Technical Help
+976,419,My payment was deducted twice,Account,Low,Neutral,Complaint
+977,550,I cannot login to my account,Billing,Critical,Neutral,Complaint
+978,197,Application is not working,Billing,High,Negative,Complaint
+979,144,My order delivery is delayed,Technical,Medium,Positive,Complaint
+980,570,I cannot login to my account,Account,Low,Negative,Information
+981,483,I am unhappy with customer support,Technical,Medium,Neutral,Information
+982,33,My payment was deducted twice,Account,Low,Positive,Information
+983,464,Application is not working,Technical,High,Positive,Refund
+984,959,My order delivery is delayed,Account,Low,Neutral,Complaint
+985,327,I need help with my subscription,Technical,Medium,Negative,Complaint
+986,946,My payment was deducted twice,Delivery,High,Positive,Information
+987,980,I need help with my subscription,Billing,Critical,Negative,Complaint
+988,30,I cannot login to my account,Billing,Low,Positive,Information
+989,105,Please refund my payment,Account,Medium,Neutral,Refund
+990,628,I am unhappy with customer support,Technical,Low,Negative,Information
+991,295,I need help with my subscription,Delivery,Critical,Neutral,Complaint
+992,564,My payment was deducted twice,Technical,Low,Negative,Complaint
+993,24,The product is not working properly,Technical,High,Neutral,Refund
+994,690,My order delivery is delayed,Delivery,Low,Negative,Complaint
+995,100,My order delivery is delayed,Delivery,High,Positive,Technical Help
+996,611,My payment was deducted twice,Account,High,Negative,Information
+997,981,I am unhappy with customer support,Delivery,High,Negative,Information
+998,715,My payment was deducted twice,Account,Medium,Negative,Refund
+999,855,The product is not working properly,Delivery,Low,Negative,Information
+1000,368,I cannot login to my account,Delivery,Low,Neutral,Refund

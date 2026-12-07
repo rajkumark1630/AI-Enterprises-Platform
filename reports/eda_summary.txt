@@ -1,0 +1,33 @@
+
+    ENTERPRISE AI PLATFORM
+    EXPLORATORY DATA ANALYSIS REPORT
+
+
+    Total Customers: 1000
+    Total Sales Transactions: 3000
+    Total Support Tickets: 1000
+
+
+    Total Sales Revenue: 153782047
+    Average Customer Spending: 5363.37
+
+
+    Total Churned Customers: 234
+
+
+    Top Customer Cities:
+    city
+Kochi        211
+Delhi        211
+Chennai      208
+Bangalore    188
+Mumbai       182
+
+
+    Ticket Categories:
+    category
+Technical    276
+Billing      258
+Account      235
+Delivery     231
+    

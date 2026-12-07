@@ -1,0 +1,6002 @@
+[
+    {
+        "customer_id": 1,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7415
+    },
+    {
+        "customer_id": 2,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 3895
+    },
+    {
+        "customer_id": 3,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 139
+    },
+    {
+        "customer_id": 4,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6686
+    },
+    {
+        "customer_id": 5,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 4875
+    },
+    {
+        "customer_id": 6,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 3933
+    },
+    {
+        "customer_id": 7,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 731
+    },
+    {
+        "customer_id": 8,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 9002
+    },
+    {
+        "customer_id": 9,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 2826
+    },
+    {
+        "customer_id": 10,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 5137
+    },
+    {
+        "customer_id": 11,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 4006
+    },
+    {
+        "customer_id": 12,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 984
+    },
+    {
+        "customer_id": 13,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 2616
+    },
+    {
+        "customer_id": 14,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 1614
+    },
+    {
+        "customer_id": 15,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 5925
+    },
+    {
+        "customer_id": 16,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 516
+    },
+    {
+        "customer_id": 17,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 6336
+    },
+    {
+        "customer_id": 18,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 3641
+    },
+    {
+        "customer_id": 19,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 3892
+    },
+    {
+        "customer_id": 20,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 4022
+    },
+    {
+        "customer_id": 21,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 7632
+    },
+    {
+        "customer_id": 22,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7019
+    },
+    {
+        "customer_id": 23,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 756
+    },
+    {
+        "customer_id": 24,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 5793
+    },
+    {
+        "customer_id": 25,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 4210
+    },
+    {
+        "customer_id": 26,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 7764
+    },
+    {
+        "customer_id": 27,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 1870
+    },
+    {
+        "customer_id": 28,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 4407
+    },
+    {
+        "customer_id": 29,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 8734
+    },
+    {
+        "customer_id": 30,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 2954
+    },
+    {
+        "customer_id": 31,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 105
+    },
+    {
+        "customer_id": 32,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 1804
+    },
+    {
+        "customer_id": 33,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 4979
+    },
+    {
+        "customer_id": 34,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5953
+    },
+    {
+        "customer_id": 35,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 2322
+    },
+    {
+        "customer_id": 36,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 5544
+    },
+    {
+        "customer_id": 37,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 9831
+    },
+    {
+        "customer_id": 38,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 7008
+    },
+    {
+        "customer_id": 39,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 3871
+    },
+    {
+        "customer_id": 40,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1905
+    },
+    {
+        "customer_id": 41,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 6973
+    },
+    {
+        "customer_id": 42,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6566
+    },
+    {
+        "customer_id": 43,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 6581
+    },
+    {
+        "customer_id": 44,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 8911
+    },
+    {
+        "customer_id": 45,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 6099
+    },
+    {
+        "customer_id": 46,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 3399
+    },
+    {
+        "customer_id": 47,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 3204
+    },
+    {
+        "customer_id": 48,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 762
+    },
+    {
+        "customer_id": 49,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 3562
+    },
+    {
+        "customer_id": 50,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 1127
+    },
+    {
+        "customer_id": 51,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 6405
+    },
+    {
+        "customer_id": 52,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 8097
+    },
+    {
+        "customer_id": 53,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 3578
+    },
+    {
+        "customer_id": 54,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 1809
+    },
+    {
+        "customer_id": 55,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 6817
+    },
+    {
+        "customer_id": 56,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 2852
+    },
+    {
+        "customer_id": 57,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 3040
+    },
+    {
+        "customer_id": 58,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 1846
+    },
+    {
+        "customer_id": 59,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 3394
+    },
+    {
+        "customer_id": 60,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 7851
+    },
+    {
+        "customer_id": 61,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 6361
+    },
+    {
+        "customer_id": 62,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 8825
+    },
+    {
+        "customer_id": 63,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 357
+    },
+    {
+        "customer_id": 64,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 9030
+    },
+    {
+        "customer_id": 65,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 463
+    },
+    {
+        "customer_id": 66,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 7969
+    },
+    {
+        "customer_id": 67,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 3719
+    },
+    {
+        "customer_id": 68,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 9447
+    },
+    {
+        "customer_id": 69,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 9729
+    },
+    {
+        "customer_id": 70,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 7906
+    },
+    {
+        "customer_id": 71,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 5403
+    },
+    {
+        "customer_id": 72,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 1055
+    },
+    {
+        "customer_id": 73,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 817
+    },
+    {
+        "customer_id": 74,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 9486
+    },
+    {
+        "customer_id": 75,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 8900
+    },
+    {
+        "customer_id": 76,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 2101
+    },
+    {
+        "customer_id": 77,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 7861
+    },
+    {
+        "customer_id": 78,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 334
+    },
+    {
+        "customer_id": 79,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 7312
+    },
+    {
+        "customer_id": 80,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 7871
+    },
+    {
+        "customer_id": 81,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 8615
+    },
+    {
+        "customer_id": 82,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 4667
+    },
+    {
+        "customer_id": 83,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 5172
+    },
+    {
+        "customer_id": 84,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 1744
+    },
+    {
+        "customer_id": 85,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 1808
+    },
+    {
+        "customer_id": 86,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5500
+    },
+    {
+        "customer_id": 87,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 8466
+    },
+    {
+        "customer_id": 88,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 154
+    },
+    {
+        "customer_id": 89,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 8069
+    },
+    {
+        "customer_id": 90,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6658
+    },
+    {
+        "customer_id": 91,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 6683
+    },
+    {
+        "customer_id": 92,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 2755
+    },
+    {
+        "customer_id": 93,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 5773
+    },
+    {
+        "customer_id": 94,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 6789
+    },
+    {
+        "customer_id": 95,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 9776
+    },
+    {
+        "customer_id": 96,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 3570
+    },
+    {
+        "customer_id": 97,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 1452
+    },
+    {
+        "customer_id": 98,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 6421
+    },
+    {
+        "customer_id": 99,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 1864
+    },
+    {
+        "customer_id": 100,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 8185
+    },
+    {
+        "customer_id": 101,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 8089
+    },
+    {
+        "customer_id": 102,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 2813
+    },
+    {
+        "customer_id": 103,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 3634
+    },
+    {
+        "customer_id": 104,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 1974
+    },
+    {
+        "customer_id": 105,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 7703
+    },
+    {
+        "customer_id": 106,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 9476
+    },
+    {
+        "customer_id": 107,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 5086
+    },
+    {
+        "customer_id": 108,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 7802
+    },
+    {
+        "customer_id": 109,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 4847
+    },
+    {
+        "customer_id": 110,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 8249
+    },
+    {
+        "customer_id": 111,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6899
+    },
+    {
+        "customer_id": 112,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 2509
+    },
+    {
+        "customer_id": 113,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 3568
+    },
+    {
+        "customer_id": 114,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 5278
+    },
+    {
+        "customer_id": 115,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 7175
+    },
+    {
+        "customer_id": 116,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 9833
+    },
+    {
+        "customer_id": 117,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 9136
+    },
+    {
+        "customer_id": 118,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 8086
+    },
+    {
+        "customer_id": 119,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 1741
+    },
+    {
+        "customer_id": 120,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 6648
+    },
+    {
+        "customer_id": 121,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 8880
+    },
+    {
+        "customer_id": 122,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 9362
+    },
+    {
+        "customer_id": 123,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 4230
+    },
+    {
+        "customer_id": 124,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 9090
+    },
+    {
+        "customer_id": 125,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 3829
+    },
+    {
+        "customer_id": 126,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 6383
+    },
+    {
+        "customer_id": 127,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 9881
+    },
+    {
+        "customer_id": 128,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 7705
+    },
+    {
+        "customer_id": 129,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 755
+    },
+    {
+        "customer_id": 130,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 5936
+    },
+    {
+        "customer_id": 131,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 4547
+    },
+    {
+        "customer_id": 132,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 1763
+    },
+    {
+        "customer_id": 133,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 3083
+    },
+    {
+        "customer_id": 134,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 6857
+    },
+    {
+        "customer_id": 135,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 1090
+    },
+    {
+        "customer_id": 136,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 7708
+    },
+    {
+        "customer_id": 137,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 7419
+    },
+    {
+        "customer_id": 138,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 2229
+    },
+    {
+        "customer_id": 139,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 3708
+    },
+    {
+        "customer_id": 140,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 2953
+    },
+    {
+        "customer_id": 141,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 2812
+    },
+    {
+        "customer_id": 142,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 1541
+    },
+    {
+        "customer_id": 143,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 6746
+    },
+    {
+        "customer_id": 144,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 3845
+    },
+    {
+        "customer_id": 145,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 5055
+    },
+    {
+        "customer_id": 146,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 8917
+    },
+    {
+        "customer_id": 147,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 4754
+    },
+    {
+        "customer_id": 148,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 4858
+    },
+    {
+        "customer_id": 149,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 504
+    },
+    {
+        "customer_id": 150,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 4008
+    },
+    {
+        "customer_id": 151,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 9845
+    },
+    {
+        "customer_id": 152,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 6739
+    },
+    {
+        "customer_id": 153,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 1933
+    },
+    {
+        "customer_id": 154,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 5510
+    },
+    {
+        "customer_id": 155,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 132
+    },
+    {
+        "customer_id": 156,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 5061
+    },
+    {
+        "customer_id": 157,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 3152
+    },
+    {
+        "customer_id": 158,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 7658
+    },
+    {
+        "customer_id": 159,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 5096
+    },
+    {
+        "customer_id": 160,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 5321
+    },
+    {
+        "customer_id": 161,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 8332
+    },
+    {
+        "customer_id": 162,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 1246
+    },
+    {
+        "customer_id": 163,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 3270
+    },
+    {
+        "customer_id": 164,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5235
+    },
+    {
+        "customer_id": 165,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 9468
+    },
+    {
+        "customer_id": 166,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 2859
+    },
+    {
+        "customer_id": 167,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6262
+    },
+    {
+        "customer_id": 168,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 9553
+    },
+    {
+        "customer_id": 169,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 2750
+    },
+    {
+        "customer_id": 170,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 3796
+    },
+    {
+        "customer_id": 171,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 9317
+    },
+    {
+        "customer_id": 172,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 1071
+    },
+    {
+        "customer_id": 173,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 3776
+    },
+    {
+        "customer_id": 174,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 4594
+    },
+    {
+        "customer_id": 175,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 36
+    },
+    {
+        "customer_id": 176,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 2911
+    },
+    {
+        "customer_id": 177,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6719
+    },
+    {
+        "customer_id": 178,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 4913
+    },
+    {
+        "customer_id": 179,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 4216
+    },
+    {
+        "customer_id": 180,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6077
+    },
+    {
+        "customer_id": 181,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 7146
+    },
+    {
+        "customer_id": 182,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 8318
+    },
+    {
+        "customer_id": 183,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 4718
+    },
+    {
+        "customer_id": 184,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 4081
+    },
+    {
+        "customer_id": 185,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 2188
+    },
+    {
+        "customer_id": 186,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 341
+    },
+    {
+        "customer_id": 187,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 3345
+    },
+    {
+        "customer_id": 188,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 9463
+    },
+    {
+        "customer_id": 189,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 9165
+    },
+    {
+        "customer_id": 190,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7857
+    },
+    {
+        "customer_id": 191,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 9327
+    },
+    {
+        "customer_id": 192,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 4642
+    },
+    {
+        "customer_id": 193,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 5287
+    },
+    {
+        "customer_id": 194,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 6633
+    },
+    {
+        "customer_id": 195,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 4237
+    },
+    {
+        "customer_id": 196,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 9002
+    },
+    {
+        "customer_id": 197,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 616
+    },
+    {
+        "customer_id": 198,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 2234
+    },
+    {
+        "customer_id": 199,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 4501
+    },
+    {
+        "customer_id": 200,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 6181
+    },
+    {
+        "customer_id": 201,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 7372
+    },
+    {
+        "customer_id": 202,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 268
+    },
+    {
+        "customer_id": 203,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 7496
+    },
+    {
+        "customer_id": 204,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 9572
+    },
+    {
+        "customer_id": 205,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 4273
+    },
+    {
+        "customer_id": 206,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 1323
+    },
+    {
+        "customer_id": 207,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 8578
+    },
+    {
+        "customer_id": 208,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 1681
+    },
+    {
+        "customer_id": 209,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7871
+    },
+    {
+        "customer_id": 210,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7080
+    },
+    {
+        "customer_id": 211,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 5549
+    },
+    {
+        "customer_id": 212,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 327
+    },
+    {
+        "customer_id": 213,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 8051
+    },
+    {
+        "customer_id": 214,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 9223
+    },
+    {
+        "customer_id": 215,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 4654
+    },
+    {
+        "customer_id": 216,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 7126
+    },
+    {
+        "customer_id": 217,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 4558
+    },
+    {
+        "customer_id": 218,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 5490
+    },
+    {
+        "customer_id": 219,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 9447
+    },
+    {
+        "customer_id": 220,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 5622
+    },
+    {
+        "customer_id": 221,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 2223
+    },
+    {
+        "customer_id": 222,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 9191
+    },
+    {
+        "customer_id": 223,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 7727
+    },
+    {
+        "customer_id": 224,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 7302
+    },
+    {
+        "customer_id": 225,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 545
+    },
+    {
+        "customer_id": 226,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 912
+    },
+    {
+        "customer_id": 227,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 8036
+    },
+    {
+        "customer_id": 228,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 6166
+    },
+    {
+        "customer_id": 229,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 6738
+    },
+    {
+        "customer_id": 230,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 9387
+    },
+    {
+        "customer_id": 231,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 9163
+    },
+    {
+        "customer_id": 232,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 3209
+    },
+    {
+        "customer_id": 233,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 3616
+    },
+    {
+        "customer_id": 234,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 356
+    },
+    {
+        "customer_id": 235,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 7197
+    },
+    {
+        "customer_id": 236,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1377
+    },
+    {
+        "customer_id": 237,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 4816
+    },
+    {
+        "customer_id": 238,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 8023
+    },
+    {
+        "customer_id": 239,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 8588
+    },
+    {
+        "customer_id": 240,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 799
+    },
+    {
+        "customer_id": 241,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 5366
+    },
+    {
+        "customer_id": 242,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 845
+    },
+    {
+        "customer_id": 243,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 3532
+    },
+    {
+        "customer_id": 244,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 4608
+    },
+    {
+        "customer_id": 245,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6602
+    },
+    {
+        "customer_id": 246,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 3811
+    },
+    {
+        "customer_id": 247,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 2466
+    },
+    {
+        "customer_id": 248,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 6074
+    },
+    {
+        "customer_id": 249,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1454
+    },
+    {
+        "customer_id": 250,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 7348
+    },
+    {
+        "customer_id": 251,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 7315
+    },
+    {
+        "customer_id": 252,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5854
+    },
+    {
+        "customer_id": 253,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 7012
+    },
+    {
+        "customer_id": 254,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 2226
+    },
+    {
+        "customer_id": 255,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 6429
+    },
+    {
+        "customer_id": 256,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 674
+    },
+    {
+        "customer_id": 257,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 4341
+    },
+    {
+        "customer_id": 258,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 4466
+    },
+    {
+        "customer_id": 259,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 4673
+    },
+    {
+        "customer_id": 260,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 9624
+    },
+    {
+        "customer_id": 261,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 7309
+    },
+    {
+        "customer_id": 262,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 450
+    },
+    {
+        "customer_id": 263,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6378
+    },
+    {
+        "customer_id": 264,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 9135
+    },
+    {
+        "customer_id": 265,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 409
+    },
+    {
+        "customer_id": 266,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 369
+    },
+    {
+        "customer_id": 267,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 7655
+    },
+    {
+        "customer_id": 268,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 5048
+    },
+    {
+        "customer_id": 269,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 3272
+    },
+    {
+        "customer_id": 270,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 1245
+    },
+    {
+        "customer_id": 271,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 3402
+    },
+    {
+        "customer_id": 272,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 9639
+    },
+    {
+        "customer_id": 273,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 762
+    },
+    {
+        "customer_id": 274,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 6701
+    },
+    {
+        "customer_id": 275,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5850
+    },
+    {
+        "customer_id": 276,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 4759
+    },
+    {
+        "customer_id": 277,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 4000
+    },
+    {
+        "customer_id": 278,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5987
+    },
+    {
+        "customer_id": 279,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 2953
+    },
+    {
+        "customer_id": 280,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 6743
+    },
+    {
+        "customer_id": 281,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 220
+    },
+    {
+        "customer_id": 282,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 7641
+    },
+    {
+        "customer_id": 283,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 1149
+    },
+    {
+        "customer_id": 284,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 5040
+    },
+    {
+        "customer_id": 285,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 1274
+    },
+    {
+        "customer_id": 286,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 5150
+    },
+    {
+        "customer_id": 287,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 8972
+    },
+    {
+        "customer_id": 288,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 8231
+    },
+    {
+        "customer_id": 289,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 4533
+    },
+    {
+        "customer_id": 290,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1253
+    },
+    {
+        "customer_id": 291,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7706
+    },
+    {
+        "customer_id": 292,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1523
+    },
+    {
+        "customer_id": 293,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 0
+    },
+    {
+        "customer_id": 294,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 9560
+    },
+    {
+        "customer_id": 295,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 6281
+    },
+    {
+        "customer_id": 296,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 6109
+    },
+    {
+        "customer_id": 297,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6621
+    },
+    {
+        "customer_id": 298,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 274
+    },
+    {
+        "customer_id": 299,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 2688
+    },
+    {
+        "customer_id": 300,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 59
+    },
+    {
+        "customer_id": 301,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 8132
+    },
+    {
+        "customer_id": 302,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 284
+    },
+    {
+        "customer_id": 303,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7883
+    },
+    {
+        "customer_id": 304,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 2862
+    },
+    {
+        "customer_id": 305,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 4151
+    },
+    {
+        "customer_id": 306,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 1101
+    },
+    {
+        "customer_id": 307,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 8715
+    },
+    {
+        "customer_id": 308,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 528
+    },
+    {
+        "customer_id": 309,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5038
+    },
+    {
+        "customer_id": 310,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 3493
+    },
+    {
+        "customer_id": 311,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 7434
+    },
+    {
+        "customer_id": 312,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 4278
+    },
+    {
+        "customer_id": 313,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 4955
+    },
+    {
+        "customer_id": 314,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 3079
+    },
+    {
+        "customer_id": 315,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 4620
+    },
+    {
+        "customer_id": 316,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 2727
+    },
+    {
+        "customer_id": 317,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 3697
+    },
+    {
+        "customer_id": 318,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 8802
+    },
+    {
+        "customer_id": 319,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 5080
+    },
+    {
+        "customer_id": 320,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 4955
+    },
+    {
+        "customer_id": 321,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 1477
+    },
+    {
+        "customer_id": 322,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 1250
+    },
+    {
+        "customer_id": 323,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 2315
+    },
+    {
+        "customer_id": 324,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 3204
+    },
+    {
+        "customer_id": 325,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5214
+    },
+    {
+        "customer_id": 326,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 3441
+    },
+    {
+        "customer_id": 327,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 1948
+    },
+    {
+        "customer_id": 328,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 5631
+    },
+    {
+        "customer_id": 329,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 1244
+    },
+    {
+        "customer_id": 330,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 5411
+    },
+    {
+        "customer_id": 331,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 6173
+    },
+    {
+        "customer_id": 332,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 2913
+    },
+    {
+        "customer_id": 333,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 1590
+    },
+    {
+        "customer_id": 334,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 8724
+    },
+    {
+        "customer_id": 335,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 909
+    },
+    {
+        "customer_id": 336,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 4230
+    },
+    {
+        "customer_id": 337,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 4245
+    },
+    {
+        "customer_id": 338,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 5107
+    },
+    {
+        "customer_id": 339,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 9965
+    },
+    {
+        "customer_id": 340,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 3967
+    },
+    {
+        "customer_id": 341,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 2840
+    },
+    {
+        "customer_id": 342,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 2535
+    },
+    {
+        "customer_id": 343,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 4836
+    },
+    {
+        "customer_id": 344,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 4845
+    },
+    {
+        "customer_id": 345,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 3221
+    },
+    {
+        "customer_id": 346,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 5445
+    },
+    {
+        "customer_id": 347,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 3207
+    },
+    {
+        "customer_id": 348,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 5254
+    },
+    {
+        "customer_id": 349,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 3109
+    },
+    {
+        "customer_id": 350,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 4863
+    },
+    {
+        "customer_id": 351,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 7224
+    },
+    {
+        "customer_id": 352,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 777
+    },
+    {
+        "customer_id": 353,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 8995
+    },
+    {
+        "customer_id": 354,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5239
+    },
+    {
+        "customer_id": 355,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 7080
+    },
+    {
+        "customer_id": 356,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 5333
+    },
+    {
+        "customer_id": 357,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 9148
+    },
+    {
+        "customer_id": 358,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 2316
+    },
+    {
+        "customer_id": 359,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 5590
+    },
+    {
+        "customer_id": 360,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 6831
+    },
+    {
+        "customer_id": 361,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 1687
+    },
+    {
+        "customer_id": 362,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 1714
+    },
+    {
+        "customer_id": 363,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1528
+    },
+    {
+        "customer_id": 364,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 8625
+    },
+    {
+        "customer_id": 365,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 4096
+    },
+    {
+        "customer_id": 366,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 6627
+    },
+    {
+        "customer_id": 367,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 8248
+    },
+    {
+        "customer_id": 368,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 1371
+    },
+    {
+        "customer_id": 369,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 6588
+    },
+    {
+        "customer_id": 370,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 9313
+    },
+    {
+        "customer_id": 371,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 499
+    },
+    {
+        "customer_id": 372,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 8135
+    },
+    {
+        "customer_id": 373,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 182
+    },
+    {
+        "customer_id": 374,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 2279
+    },
+    {
+        "customer_id": 375,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 2121
+    },
+    {
+        "customer_id": 376,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 805
+    },
+    {
+        "customer_id": 377,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 2388
+    },
+    {
+        "customer_id": 378,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 7590
+    },
+    {
+        "customer_id": 379,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 8082
+    },
+    {
+        "customer_id": 380,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 3135
+    },
+    {
+        "customer_id": 381,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 2371
+    },
+    {
+        "customer_id": 382,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 4837
+    },
+    {
+        "customer_id": 383,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 732
+    },
+    {
+        "customer_id": 384,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 2415
+    },
+    {
+        "customer_id": 385,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 6227
+    },
+    {
+        "customer_id": 386,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 9050
+    },
+    {
+        "customer_id": 387,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 2980
+    },
+    {
+        "customer_id": 388,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 6856
+    },
+    {
+        "customer_id": 389,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7816
+    },
+    {
+        "customer_id": 390,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 6539
+    },
+    {
+        "customer_id": 391,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 9495
+    },
+    {
+        "customer_id": 392,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 1366
+    },
+    {
+        "customer_id": 393,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 6424
+    },
+    {
+        "customer_id": 394,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 577
+    },
+    {
+        "customer_id": 395,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 5394
+    },
+    {
+        "customer_id": 396,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 2204
+    },
+    {
+        "customer_id": 397,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 8697
+    },
+    {
+        "customer_id": 398,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 5694
+    },
+    {
+        "customer_id": 399,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 1213
+    },
+    {
+        "customer_id": 400,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 859
+    },
+    {
+        "customer_id": 401,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 2261
+    },
+    {
+        "customer_id": 402,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 1600
+    },
+    {
+        "customer_id": 403,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 149
+    },
+    {
+        "customer_id": 404,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 9652
+    },
+    {
+        "customer_id": 405,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 1304
+    },
+    {
+        "customer_id": 406,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 8338
+    },
+    {
+        "customer_id": 407,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 5394
+    },
+    {
+        "customer_id": 408,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 8536
+    },
+    {
+        "customer_id": 409,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 9176
+    },
+    {
+        "customer_id": 410,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 5046
+    },
+    {
+        "customer_id": 411,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 4253
+    },
+    {
+        "customer_id": 412,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 5925
+    },
+    {
+        "customer_id": 413,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 7217
+    },
+    {
+        "customer_id": 414,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 9642
+    },
+    {
+        "customer_id": 415,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 6698
+    },
+    {
+        "customer_id": 416,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 922
+    },
+    {
+        "customer_id": 417,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 2065
+    },
+    {
+        "customer_id": 418,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 128
+    },
+    {
+        "customer_id": 419,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 8662
+    },
+    {
+        "customer_id": 420,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 6225
+    },
+    {
+        "customer_id": 421,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 6022
+    },
+    {
+        "customer_id": 422,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 8610
+    },
+    {
+        "customer_id": 423,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 1815
+    },
+    {
+        "customer_id": 424,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 4021
+    },
+    {
+        "customer_id": 425,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 683
+    },
+    {
+        "customer_id": 426,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 6997
+    },
+    {
+        "customer_id": 427,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7945
+    },
+    {
+        "customer_id": 428,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 8231
+    },
+    {
+        "customer_id": 429,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 4563
+    },
+    {
+        "customer_id": 430,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 7858
+    },
+    {
+        "customer_id": 431,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 9413
+    },
+    {
+        "customer_id": 432,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5484
+    },
+    {
+        "customer_id": 433,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 3785
+    },
+    {
+        "customer_id": 434,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 1329
+    },
+    {
+        "customer_id": 435,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 5646
+    },
+    {
+        "customer_id": 436,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 8240
+    },
+    {
+        "customer_id": 437,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 8805
+    },
+    {
+        "customer_id": 438,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1425
+    },
+    {
+        "customer_id": 439,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 8627
+    },
+    {
+        "customer_id": 440,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 7021
+    },
+    {
+        "customer_id": 441,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1971
+    },
+    {
+        "customer_id": 442,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 6953
+    },
+    {
+        "customer_id": 443,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 3670
+    },
+    {
+        "customer_id": 444,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5826
+    },
+    {
+        "customer_id": 445,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 5868
+    },
+    {
+        "customer_id": 446,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1828
+    },
+    {
+        "customer_id": 447,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 8673
+    },
+    {
+        "customer_id": 448,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 130
+    },
+    {
+        "customer_id": 449,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 5750
+    },
+    {
+        "customer_id": 450,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 1806
+    },
+    {
+        "customer_id": 451,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 616
+    },
+    {
+        "customer_id": 452,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 9430
+    },
+    {
+        "customer_id": 453,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 2827
+    },
+    {
+        "customer_id": 454,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 2068
+    },
+    {
+        "customer_id": 455,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 5002
+    },
+    {
+        "customer_id": 456,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6251
+    },
+    {
+        "customer_id": 457,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 9301
+    },
+    {
+        "customer_id": 458,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 807
+    },
+    {
+        "customer_id": 459,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 4498
+    },
+    {
+        "customer_id": 460,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 3220
+    },
+    {
+        "customer_id": 461,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 1179
+    },
+    {
+        "customer_id": 462,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 7186
+    },
+    {
+        "customer_id": 463,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 8634
+    },
+    {
+        "customer_id": 464,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 7962
+    },
+    {
+        "customer_id": 465,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 5346
+    },
+    {
+        "customer_id": 466,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 6829
+    },
+    {
+        "customer_id": 467,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 4014
+    },
+    {
+        "customer_id": 468,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 670
+    },
+    {
+        "customer_id": 469,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 4379
+    },
+    {
+        "customer_id": 470,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 8122
+    },
+    {
+        "customer_id": 471,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 5451
+    },
+    {
+        "customer_id": 472,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 4897
+    },
+    {
+        "customer_id": 473,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 9818
+    },
+    {
+        "customer_id": 474,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6697
+    },
+    {
+        "customer_id": 475,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 8213
+    },
+    {
+        "customer_id": 476,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 2796
+    },
+    {
+        "customer_id": 477,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 5258
+    },
+    {
+        "customer_id": 478,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 321
+    },
+    {
+        "customer_id": 479,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 5573
+    },
+    {
+        "customer_id": 480,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 1463
+    },
+    {
+        "customer_id": 481,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 2988
+    },
+    {
+        "customer_id": 482,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 3564
+    },
+    {
+        "customer_id": 483,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7826
+    },
+    {
+        "customer_id": 484,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 6478
+    },
+    {
+        "customer_id": 485,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 9194
+    },
+    {
+        "customer_id": 486,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 5626
+    },
+    {
+        "customer_id": 487,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 9947
+    },
+    {
+        "customer_id": 488,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 7917
+    },
+    {
+        "customer_id": 489,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 1122
+    },
+    {
+        "customer_id": 490,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 4897
+    },
+    {
+        "customer_id": 491,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 9896
+    },
+    {
+        "customer_id": 492,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 3375
+    },
+    {
+        "customer_id": 493,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 4515
+    },
+    {
+        "customer_id": 494,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 8476
+    },
+    {
+        "customer_id": 495,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 4458
+    },
+    {
+        "customer_id": 496,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 7116
+    },
+    {
+        "customer_id": 497,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5230
+    },
+    {
+        "customer_id": 498,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 307
+    },
+    {
+        "customer_id": 499,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 4964
+    },
+    {
+        "customer_id": 500,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 5012
+    },
+    {
+        "customer_id": 501,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 8798
+    },
+    {
+        "customer_id": 502,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1668
+    },
+    {
+        "customer_id": 503,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 9235
+    },
+    {
+        "customer_id": 504,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 43
+    },
+    {
+        "customer_id": 505,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 7976
+    },
+    {
+        "customer_id": 506,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 4889
+    },
+    {
+        "customer_id": 507,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 3448
+    },
+    {
+        "customer_id": 508,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7645
+    },
+    {
+        "customer_id": 509,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 782
+    },
+    {
+        "customer_id": 510,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 5456
+    },
+    {
+        "customer_id": 511,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7452
+    },
+    {
+        "customer_id": 512,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 4306
+    },
+    {
+        "customer_id": 513,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 4299
+    },
+    {
+        "customer_id": 514,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 2833
+    },
+    {
+        "customer_id": 515,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7672
+    },
+    {
+        "customer_id": 516,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 4170
+    },
+    {
+        "customer_id": 517,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 5613
+    },
+    {
+        "customer_id": 518,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5062
+    },
+    {
+        "customer_id": 519,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 8748
+    },
+    {
+        "customer_id": 520,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7661
+    },
+    {
+        "customer_id": 521,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 2484
+    },
+    {
+        "customer_id": 522,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 8788
+    },
+    {
+        "customer_id": 523,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5726
+    },
+    {
+        "customer_id": 524,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 7962
+    },
+    {
+        "customer_id": 525,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5933
+    },
+    {
+        "customer_id": 526,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 6593
+    },
+    {
+        "customer_id": 527,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 8698
+    },
+    {
+        "customer_id": 528,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 3168
+    },
+    {
+        "customer_id": 529,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 3904
+    },
+    {
+        "customer_id": 530,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 7275
+    },
+    {
+        "customer_id": 531,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 298
+    },
+    {
+        "customer_id": 532,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 4122
+    },
+    {
+        "customer_id": 533,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1573
+    },
+    {
+        "customer_id": 534,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 9664
+    },
+    {
+        "customer_id": 535,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 4765
+    },
+    {
+        "customer_id": 536,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 5232
+    },
+    {
+        "customer_id": 537,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 8490
+    },
+    {
+        "customer_id": 538,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 4643
+    },
+    {
+        "customer_id": 539,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 607
+    },
+    {
+        "customer_id": 540,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 416
+    },
+    {
+        "customer_id": 541,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 1651
+    },
+    {
+        "customer_id": 542,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 7538
+    },
+    {
+        "customer_id": 543,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 644
+    },
+    {
+        "customer_id": 544,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 577
+    },
+    {
+        "customer_id": 545,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 9384
+    },
+    {
+        "customer_id": 546,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 8009
+    },
+    {
+        "customer_id": 547,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 8667
+    },
+    {
+        "customer_id": 548,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 1603
+    },
+    {
+        "customer_id": 549,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 1799
+    },
+    {
+        "customer_id": 550,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 9005
+    },
+    {
+        "customer_id": 551,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 6583
+    },
+    {
+        "customer_id": 552,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 3243
+    },
+    {
+        "customer_id": 553,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 3934
+    },
+    {
+        "customer_id": 554,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 8637
+    },
+    {
+        "customer_id": 555,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 8012
+    },
+    {
+        "customer_id": 556,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 2098
+    },
+    {
+        "customer_id": 557,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 4425
+    },
+    {
+        "customer_id": 558,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 3776
+    },
+    {
+        "customer_id": 559,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 3176
+    },
+    {
+        "customer_id": 560,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 4458
+    },
+    {
+        "customer_id": 561,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 9889
+    },
+    {
+        "customer_id": 562,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 2702
+    },
+    {
+        "customer_id": 563,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 3714
+    },
+    {
+        "customer_id": 564,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 3686
+    },
+    {
+        "customer_id": 565,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 9302
+    },
+    {
+        "customer_id": 566,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1024
+    },
+    {
+        "customer_id": 567,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 3211
+    },
+    {
+        "customer_id": 568,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 7475
+    },
+    {
+        "customer_id": 569,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 7159
+    },
+    {
+        "customer_id": 570,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 6387
+    },
+    {
+        "customer_id": 571,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 5614
+    },
+    {
+        "customer_id": 572,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 3887
+    },
+    {
+        "customer_id": 573,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1119
+    },
+    {
+        "customer_id": 574,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 7031
+    },
+    {
+        "customer_id": 575,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 2068
+    },
+    {
+        "customer_id": 576,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 2723
+    },
+    {
+        "customer_id": 577,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 2726
+    },
+    {
+        "customer_id": 578,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 6186
+    },
+    {
+        "customer_id": 579,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 9594
+    },
+    {
+        "customer_id": 580,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 5458
+    },
+    {
+        "customer_id": 581,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5217
+    },
+    {
+        "customer_id": 582,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 4470
+    },
+    {
+        "customer_id": 583,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 3518
+    },
+    {
+        "customer_id": 584,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 5194
+    },
+    {
+        "customer_id": 585,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 1251
+    },
+    {
+        "customer_id": 586,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 8721
+    },
+    {
+        "customer_id": 587,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 3503
+    },
+    {
+        "customer_id": 588,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 3073
+    },
+    {
+        "customer_id": 589,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 2365
+    },
+    {
+        "customer_id": 590,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 9054
+    },
+    {
+        "customer_id": 591,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 7283
+    },
+    {
+        "customer_id": 592,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1633
+    },
+    {
+        "customer_id": 593,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 1315
+    },
+    {
+        "customer_id": 594,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 2204
+    },
+    {
+        "customer_id": 595,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 1220
+    },
+    {
+        "customer_id": 596,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 3249
+    },
+    {
+        "customer_id": 597,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 4373
+    },
+    {
+        "customer_id": 598,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 1823
+    },
+    {
+        "customer_id": 599,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 2768
+    },
+    {
+        "customer_id": 600,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 187
+    },
+    {
+        "customer_id": 601,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 8325
+    },
+    {
+        "customer_id": 602,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 4769
+    },
+    {
+        "customer_id": 603,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 757
+    },
+    {
+        "customer_id": 604,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 7916
+    },
+    {
+        "customer_id": 605,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 8904
+    },
+    {
+        "customer_id": 606,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6180
+    },
+    {
+        "customer_id": 607,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 42
+    },
+    {
+        "customer_id": 608,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 7909
+    },
+    {
+        "customer_id": 609,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 3039
+    },
+    {
+        "customer_id": 610,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 2413
+    },
+    {
+        "customer_id": 611,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 8939
+    },
+    {
+        "customer_id": 612,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 4911
+    },
+    {
+        "customer_id": 613,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 9409
+    },
+    {
+        "customer_id": 614,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 3705
+    },
+    {
+        "customer_id": 615,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 4872
+    },
+    {
+        "customer_id": 616,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 4205
+    },
+    {
+        "customer_id": 617,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 4890
+    },
+    {
+        "customer_id": 618,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 6574
+    },
+    {
+        "customer_id": 619,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 3779
+    },
+    {
+        "customer_id": 620,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 4098
+    },
+    {
+        "customer_id": 621,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 253
+    },
+    {
+        "customer_id": 622,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 2141
+    },
+    {
+        "customer_id": 623,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 9767
+    },
+    {
+        "customer_id": 624,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 2021
+    },
+    {
+        "customer_id": 625,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 9152
+    },
+    {
+        "customer_id": 626,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 6506
+    },
+    {
+        "customer_id": 627,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 7611
+    },
+    {
+        "customer_id": 628,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 4542
+    },
+    {
+        "customer_id": 629,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 5441
+    },
+    {
+        "customer_id": 630,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 9803
+    },
+    {
+        "customer_id": 631,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 2269
+    },
+    {
+        "customer_id": 632,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 6578
+    },
+    {
+        "customer_id": 633,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 2854
+    },
+    {
+        "customer_id": 634,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 9361
+    },
+    {
+        "customer_id": 635,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 6010
+    },
+    {
+        "customer_id": 636,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 2319
+    },
+    {
+        "customer_id": 637,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 6030
+    },
+    {
+        "customer_id": 638,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 3147
+    },
+    {
+        "customer_id": 639,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 6688
+    },
+    {
+        "customer_id": 640,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 3920
+    },
+    {
+        "customer_id": 641,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 7864
+    },
+    {
+        "customer_id": 642,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 4156
+    },
+    {
+        "customer_id": 643,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 5655
+    },
+    {
+        "customer_id": 644,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 2669
+    },
+    {
+        "customer_id": 645,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 771
+    },
+    {
+        "customer_id": 646,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 8897
+    },
+    {
+        "customer_id": 647,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 1421
+    },
+    {
+        "customer_id": 648,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 8408
+    },
+    {
+        "customer_id": 649,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 3613
+    },
+    {
+        "customer_id": 650,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 1637
+    },
+    {
+        "customer_id": 651,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1334
+    },
+    {
+        "customer_id": 652,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 3149
+    },
+    {
+        "customer_id": 653,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 6730
+    },
+    {
+        "customer_id": 654,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 9390
+    },
+    {
+        "customer_id": 655,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 2122
+    },
+    {
+        "customer_id": 656,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 78
+    },
+    {
+        "customer_id": 657,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 6425
+    },
+    {
+        "customer_id": 658,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 9097
+    },
+    {
+        "customer_id": 659,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 3916
+    },
+    {
+        "customer_id": 660,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 9152
+    },
+    {
+        "customer_id": 661,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 9131
+    },
+    {
+        "customer_id": 662,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 7495
+    },
+    {
+        "customer_id": 663,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 993
+    },
+    {
+        "customer_id": 664,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 4584
+    },
+    {
+        "customer_id": 665,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 5318
+    },
+    {
+        "customer_id": 666,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 1311
+    },
+    {
+        "customer_id": 667,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 730
+    },
+    {
+        "customer_id": 668,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 2900
+    },
+    {
+        "customer_id": 669,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7392
+    },
+    {
+        "customer_id": 670,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 4325
+    },
+    {
+        "customer_id": 671,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 5
+    },
+    {
+        "customer_id": 672,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 8738
+    },
+    {
+        "customer_id": 673,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 7189
+    },
+    {
+        "customer_id": 674,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 8870
+    },
+    {
+        "customer_id": 675,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 6340
+    },
+    {
+        "customer_id": 676,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 4743
+    },
+    {
+        "customer_id": 677,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 843
+    },
+    {
+        "customer_id": 678,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 9498
+    },
+    {
+        "customer_id": 679,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 6775
+    },
+    {
+        "customer_id": 680,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 1761
+    },
+    {
+        "customer_id": 681,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 9439
+    },
+    {
+        "customer_id": 682,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 5024
+    },
+    {
+        "customer_id": 683,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 4750
+    },
+    {
+        "customer_id": 684,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5593
+    },
+    {
+        "customer_id": 685,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 8384
+    },
+    {
+        "customer_id": 686,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 2726
+    },
+    {
+        "customer_id": 687,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 4850
+    },
+    {
+        "customer_id": 688,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 405
+    },
+    {
+        "customer_id": 689,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 9975
+    },
+    {
+        "customer_id": 690,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 8657
+    },
+    {
+        "customer_id": 691,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 186
+    },
+    {
+        "customer_id": 692,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 9668
+    },
+    {
+        "customer_id": 693,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 1108
+    },
+    {
+        "customer_id": 694,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 6713
+    },
+    {
+        "customer_id": 695,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 7255
+    },
+    {
+        "customer_id": 696,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 7193
+    },
+    {
+        "customer_id": 697,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 669
+    },
+    {
+        "customer_id": 698,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 2364
+    },
+    {
+        "customer_id": 699,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 8142
+    },
+    {
+        "customer_id": 700,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 7275
+    },
+    {
+        "customer_id": 701,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 903
+    },
+    {
+        "customer_id": 702,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 5858
+    },
+    {
+        "customer_id": 703,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 9075
+    },
+    {
+        "customer_id": 704,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 3070
+    },
+    {
+        "customer_id": 705,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 8841
+    },
+    {
+        "customer_id": 706,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 3304
+    },
+    {
+        "customer_id": 707,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 3155
+    },
+    {
+        "customer_id": 708,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 2344
+    },
+    {
+        "customer_id": 709,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 4132
+    },
+    {
+        "customer_id": 710,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 369
+    },
+    {
+        "customer_id": 711,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 6190
+    },
+    {
+        "customer_id": 712,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 37
+    },
+    {
+        "customer_id": 713,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 2138
+    },
+    {
+        "customer_id": 714,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 7170
+    },
+    {
+        "customer_id": 715,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 2303
+    },
+    {
+        "customer_id": 716,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 2237
+    },
+    {
+        "customer_id": 717,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 7903
+    },
+    {
+        "customer_id": 718,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 6267
+    },
+    {
+        "customer_id": 719,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 8700
+    },
+    {
+        "customer_id": 720,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 8711
+    },
+    {
+        "customer_id": 721,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 4020
+    },
+    {
+        "customer_id": 722,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 9480
+    },
+    {
+        "customer_id": 723,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 2731
+    },
+    {
+        "customer_id": 724,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5095
+    },
+    {
+        "customer_id": 725,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 5308
+    },
+    {
+        "customer_id": 726,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6720
+    },
+    {
+        "customer_id": 727,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 5982
+    },
+    {
+        "customer_id": 728,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 7858
+    },
+    {
+        "customer_id": 729,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 8918
+    },
+    {
+        "customer_id": 730,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 2956
+    },
+    {
+        "customer_id": 731,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 9668
+    },
+    {
+        "customer_id": 732,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 2004
+    },
+    {
+        "customer_id": 733,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 7873
+    },
+    {
+        "customer_id": 734,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 5341
+    },
+    {
+        "customer_id": 735,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 3421
+    },
+    {
+        "customer_id": 736,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 9271
+    },
+    {
+        "customer_id": 737,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 8509
+    },
+    {
+        "customer_id": 738,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 1249
+    },
+    {
+        "customer_id": 739,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 5074
+    },
+    {
+        "customer_id": 740,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 2845
+    },
+    {
+        "customer_id": 741,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 9460
+    },
+    {
+        "customer_id": 742,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 4922
+    },
+    {
+        "customer_id": 743,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 136
+    },
+    {
+        "customer_id": 744,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 2994
+    },
+    {
+        "customer_id": 745,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 73
+    },
+    {
+        "customer_id": 746,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 1287
+    },
+    {
+        "customer_id": 747,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 8635
+    },
+    {
+        "customer_id": 748,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 5545
+    },
+    {
+        "customer_id": 749,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 347
+    },
+    {
+        "customer_id": 750,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 59
+    },
+    {
+        "customer_id": 751,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 5912
+    },
+    {
+        "customer_id": 752,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 4449
+    },
+    {
+        "customer_id": 753,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 4512
+    },
+    {
+        "customer_id": 754,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 1116
+    },
+    {
+        "customer_id": 755,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 6648
+    },
+    {
+        "customer_id": 756,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 7642
+    },
+    {
+        "customer_id": 757,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 1600
+    },
+    {
+        "customer_id": 758,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 6647
+    },
+    {
+        "customer_id": 759,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 4518
+    },
+    {
+        "customer_id": 760,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 3765
+    },
+    {
+        "customer_id": 761,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 7885
+    },
+    {
+        "customer_id": 762,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 8894
+    },
+    {
+        "customer_id": 763,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 219
+    },
+    {
+        "customer_id": 764,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 2322
+    },
+    {
+        "customer_id": 765,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 6519
+    },
+    {
+        "customer_id": 766,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 802
+    },
+    {
+        "customer_id": 767,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 5498
+    },
+    {
+        "customer_id": 768,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 3753
+    },
+    {
+        "customer_id": 769,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 7953
+    },
+    {
+        "customer_id": 770,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 8708
+    },
+    {
+        "customer_id": 771,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 7541
+    },
+    {
+        "customer_id": 772,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 5979
+    },
+    {
+        "customer_id": 773,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 9265
+    },
+    {
+        "customer_id": 774,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 9982
+    },
+    {
+        "customer_id": 775,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 453
+    },
+    {
+        "customer_id": 776,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 1206
+    },
+    {
+        "customer_id": 777,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 1952
+    },
+    {
+        "customer_id": 778,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 2069
+    },
+    {
+        "customer_id": 779,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 2447
+    },
+    {
+        "customer_id": 780,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 4401
+    },
+    {
+        "customer_id": 781,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 9592
+    },
+    {
+        "customer_id": 782,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 9722
+    },
+    {
+        "customer_id": 783,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 8774
+    },
+    {
+        "customer_id": 784,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 2046
+    },
+    {
+        "customer_id": 785,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 3457
+    },
+    {
+        "customer_id": 786,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 4627
+    },
+    {
+        "customer_id": 787,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 7645
+    },
+    {
+        "customer_id": 788,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 4959
+    },
+    {
+        "customer_id": 789,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 3006
+    },
+    {
+        "customer_id": 790,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 3903
+    },
+    {
+        "customer_id": 791,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 6315
+    },
+    {
+        "customer_id": 792,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 9851
+    },
+    {
+        "customer_id": 793,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 1148
+    },
+    {
+        "customer_id": 794,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 9422
+    },
+    {
+        "customer_id": 795,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 3860
+    },
+    {
+        "customer_id": 796,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 7864
+    },
+    {
+        "customer_id": 797,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 4867
+    },
+    {
+        "customer_id": 798,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 3236
+    },
+    {
+        "customer_id": 799,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7576
+    },
+    {
+        "customer_id": 800,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 9889
+    },
+    {
+        "customer_id": 801,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 7807
+    },
+    {
+        "customer_id": 802,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 6653
+    },
+    {
+        "customer_id": 803,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 8495
+    },
+    {
+        "customer_id": 804,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 9361
+    },
+    {
+        "customer_id": 805,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 4427
+    },
+    {
+        "customer_id": 806,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 2053
+    },
+    {
+        "customer_id": 807,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 9522
+    },
+    {
+        "customer_id": 808,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 500
+    },
+    {
+        "customer_id": 809,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 155
+    },
+    {
+        "customer_id": 810,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 5805
+    },
+    {
+        "customer_id": 811,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 7829
+    },
+    {
+        "customer_id": 812,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 4718
+    },
+    {
+        "customer_id": 813,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6257
+    },
+    {
+        "customer_id": 814,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 5996
+    },
+    {
+        "customer_id": 815,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 541
+    },
+    {
+        "customer_id": 816,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 9823
+    },
+    {
+        "customer_id": 817,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 9755
+    },
+    {
+        "customer_id": 818,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 960
+    },
+    {
+        "customer_id": 819,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 2429
+    },
+    {
+        "customer_id": 820,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 1781
+    },
+    {
+        "customer_id": 821,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 3020
+    },
+    {
+        "customer_id": 822,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 5091
+    },
+    {
+        "customer_id": 823,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 8050
+    },
+    {
+        "customer_id": 824,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 9364
+    },
+    {
+        "customer_id": 825,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 1077
+    },
+    {
+        "customer_id": 826,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 10000
+    },
+    {
+        "customer_id": 827,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 5406
+    },
+    {
+        "customer_id": 828,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5016
+    },
+    {
+        "customer_id": 829,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 9424
+    },
+    {
+        "customer_id": 830,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6836
+    },
+    {
+        "customer_id": 831,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 7809
+    },
+    {
+        "customer_id": 832,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 4082
+    },
+    {
+        "customer_id": 833,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 2722
+    },
+    {
+        "customer_id": 834,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 4934
+    },
+    {
+        "customer_id": 835,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 6597
+    },
+    {
+        "customer_id": 836,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 699
+    },
+    {
+        "customer_id": 837,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 9914
+    },
+    {
+        "customer_id": 838,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 910
+    },
+    {
+        "customer_id": 839,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 7426
+    },
+    {
+        "customer_id": 840,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 5107
+    },
+    {
+        "customer_id": 841,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 7399
+    },
+    {
+        "customer_id": 842,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 5322
+    },
+    {
+        "customer_id": 843,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 860
+    },
+    {
+        "customer_id": 844,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 4072
+    },
+    {
+        "customer_id": 845,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 8072
+    },
+    {
+        "customer_id": 846,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 7092
+    },
+    {
+        "customer_id": 847,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 4385
+    },
+    {
+        "customer_id": 848,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 5009
+    },
+    {
+        "customer_id": 849,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 9625
+    },
+    {
+        "customer_id": 850,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 5234
+    },
+    {
+        "customer_id": 851,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 5681
+    },
+    {
+        "customer_id": 852,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 9141
+    },
+    {
+        "customer_id": 853,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 7482
+    },
+    {
+        "customer_id": 854,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 8371
+    },
+    {
+        "customer_id": 855,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 4034
+    },
+    {
+        "customer_id": 856,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 3808
+    },
+    {
+        "customer_id": 857,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 4072
+    },
+    {
+        "customer_id": 858,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 2962
+    },
+    {
+        "customer_id": 859,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 5082
+    },
+    {
+        "customer_id": 860,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 2499
+    },
+    {
+        "customer_id": 861,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 4153
+    },
+    {
+        "customer_id": 862,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 3127
+    },
+    {
+        "customer_id": 863,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 900
+    },
+    {
+        "customer_id": 864,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 5682
+    },
+    {
+        "customer_id": 865,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 1189
+    },
+    {
+        "customer_id": 866,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 2056
+    },
+    {
+        "customer_id": 867,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 5351
+    },
+    {
+        "customer_id": 868,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 7986
+    },
+    {
+        "customer_id": 869,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 5840
+    },
+    {
+        "customer_id": 870,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 887
+    },
+    {
+        "customer_id": 871,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 4479
+    },
+    {
+        "customer_id": 872,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 4901
+    },
+    {
+        "customer_id": 873,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5006
+    },
+    {
+        "customer_id": 874,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 9727
+    },
+    {
+        "customer_id": 875,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6099
+    },
+    {
+        "customer_id": 876,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 5255
+    },
+    {
+        "customer_id": 877,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 7967
+    },
+    {
+        "customer_id": 878,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 4087
+    },
+    {
+        "customer_id": 879,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 5722
+    },
+    {
+        "customer_id": 880,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 4160
+    },
+    {
+        "customer_id": 881,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 1803
+    },
+    {
+        "customer_id": 882,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5145
+    },
+    {
+        "customer_id": 883,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 1986
+    },
+    {
+        "customer_id": 884,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 3778
+    },
+    {
+        "customer_id": 885,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 4549
+    },
+    {
+        "customer_id": 886,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 285
+    },
+    {
+        "customer_id": 887,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 6725
+    },
+    {
+        "customer_id": 888,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 8789
+    },
+    {
+        "customer_id": 889,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 3890
+    },
+    {
+        "customer_id": 890,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 151
+    },
+    {
+        "customer_id": 891,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 7140
+    },
+    {
+        "customer_id": 892,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 680
+    },
+    {
+        "customer_id": 893,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 896
+    },
+    {
+        "customer_id": 894,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 8207
+    },
+    {
+        "customer_id": 895,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 9759
+    },
+    {
+        "customer_id": 896,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1267
+    },
+    {
+        "customer_id": 897,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 3535
+    },
+    {
+        "customer_id": 898,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 8276
+    },
+    {
+        "customer_id": 899,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 1790
+    },
+    {
+        "customer_id": 900,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 4661
+    },
+    {
+        "customer_id": 901,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 820
+    },
+    {
+        "customer_id": 902,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 7955
+    },
+    {
+        "customer_id": 903,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 626
+    },
+    {
+        "customer_id": 904,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 1877
+    },
+    {
+        "customer_id": 905,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 9090
+    },
+    {
+        "customer_id": 906,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 8327
+    },
+    {
+        "customer_id": 907,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1451
+    },
+    {
+        "customer_id": 908,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 9762
+    },
+    {
+        "customer_id": 909,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 576
+    },
+    {
+        "customer_id": 910,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 6557
+    },
+    {
+        "customer_id": 911,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 7841
+    },
+    {
+        "customer_id": 912,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 197
+    },
+    {
+        "customer_id": 913,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 7999
+    },
+    {
+        "customer_id": 914,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 9076
+    },
+    {
+        "customer_id": 915,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 7330
+    },
+    {
+        "customer_id": 916,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 7505
+    },
+    {
+        "customer_id": 917,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6880
+    },
+    {
+        "customer_id": 918,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 7636
+    },
+    {
+        "customer_id": 919,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 8740
+    },
+    {
+        "customer_id": 920,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 6559
+    },
+    {
+        "customer_id": 921,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1691
+    },
+    {
+        "customer_id": 922,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 4653
+    },
+    {
+        "customer_id": 923,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 7560
+    },
+    {
+        "customer_id": 924,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 6349
+    },
+    {
+        "customer_id": 925,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 9245
+    },
+    {
+        "customer_id": 926,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 6208
+    },
+    {
+        "customer_id": 927,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 6104
+    },
+    {
+        "customer_id": 928,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 8051
+    },
+    {
+        "customer_id": 929,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 6962
+    },
+    {
+        "customer_id": 930,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7063
+    },
+    {
+        "customer_id": 931,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 9955
+    },
+    {
+        "customer_id": 932,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 3395
+    },
+    {
+        "customer_id": 933,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 1464
+    },
+    {
+        "customer_id": 934,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 3432
+    },
+    {
+        "customer_id": 935,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 530
+    },
+    {
+        "customer_id": 936,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 8671
+    },
+    {
+        "customer_id": 937,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5427
+    },
+    {
+        "customer_id": 938,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 7695
+    },
+    {
+        "customer_id": 939,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 3964
+    },
+    {
+        "customer_id": 940,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 1628
+    },
+    {
+        "customer_id": 941,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 9129
+    },
+    {
+        "customer_id": 942,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 9697
+    },
+    {
+        "customer_id": 943,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 1765
+    },
+    {
+        "customer_id": 944,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 8970
+    },
+    {
+        "customer_id": 945,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 206
+    },
+    {
+        "customer_id": 946,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 4302
+    },
+    {
+        "customer_id": 947,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 6143
+    },
+    {
+        "customer_id": 948,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 5263
+    },
+    {
+        "customer_id": 949,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 5604
+    },
+    {
+        "customer_id": 950,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 8311
+    },
+    {
+        "customer_id": 951,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 9306
+    },
+    {
+        "customer_id": 952,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 7507
+    },
+    {
+        "customer_id": 953,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 2213
+    },
+    {
+        "customer_id": 954,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 1595
+    },
+    {
+        "customer_id": 955,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 216
+    },
+    {
+        "customer_id": 956,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 4075
+    },
+    {
+        "customer_id": 957,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 450
+    },
+    {
+        "customer_id": 958,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 4768
+    },
+    {
+        "customer_id": 959,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 2578
+    },
+    {
+        "customer_id": 960,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 290
+    },
+    {
+        "customer_id": 961,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 1742
+    },
+    {
+        "customer_id": 962,
+        "customer_region": "West",
+        "customer_status": "Inactive",
+        "loyalty_points": 5146
+    },
+    {
+        "customer_id": 963,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 6348
+    },
+    {
+        "customer_id": 964,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 3189
+    },
+    {
+        "customer_id": 965,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 8550
+    },
+    {
+        "customer_id": 966,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 2380
+    },
+    {
+        "customer_id": 967,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 7411
+    },
+    {
+        "customer_id": 968,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 912
+    },
+    {
+        "customer_id": 969,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 2087
+    },
+    {
+        "customer_id": 970,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 2124
+    },
+    {
+        "customer_id": 971,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 638
+    },
+    {
+        "customer_id": 972,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7669
+    },
+    {
+        "customer_id": 973,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 3022
+    },
+    {
+        "customer_id": 974,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 6045
+    },
+    {
+        "customer_id": 975,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 1675
+    },
+    {
+        "customer_id": 976,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 5518
+    },
+    {
+        "customer_id": 977,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 6595
+    },
+    {
+        "customer_id": 978,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 8884
+    },
+    {
+        "customer_id": 979,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 3563
+    },
+    {
+        "customer_id": 980,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 8637
+    },
+    {
+        "customer_id": 981,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 7961
+    },
+    {
+        "customer_id": 982,
+        "customer_region": "South",
+        "customer_status": "Inactive",
+        "loyalty_points": 3173
+    },
+    {
+        "customer_id": 983,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 5347
+    },
+    {
+        "customer_id": 984,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 6404
+    },
+    {
+        "customer_id": 985,
+        "customer_region": "East",
+        "customer_status": "Inactive",
+        "loyalty_points": 4960
+    },
+    {
+        "customer_id": 986,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 242
+    },
+    {
+        "customer_id": 987,
+        "customer_region": "North",
+        "customer_status": "Active",
+        "loyalty_points": 4252
+    },
+    {
+        "customer_id": 988,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 8793
+    },
+    {
+        "customer_id": 989,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 1155
+    },
+    {
+        "customer_id": 990,
+        "customer_region": "North",
+        "customer_status": "Inactive",
+        "loyalty_points": 3845
+    },
+    {
+        "customer_id": 991,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 4918
+    },
+    {
+        "customer_id": 992,
+        "customer_region": "East",
+        "customer_status": "Active",
+        "loyalty_points": 3708
+    },
+    {
+        "customer_id": 993,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 8732
+    },
+    {
+        "customer_id": 994,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 6230
+    },
+    {
+        "customer_id": 995,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 4318
+    },
+    {
+        "customer_id": 996,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 9400
+    },
+    {
+        "customer_id": 997,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 6278
+    },
+    {
+        "customer_id": 998,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 4320
+    },
+    {
+        "customer_id": 999,
+        "customer_region": "West",
+        "customer_status": "Active",
+        "loyalty_points": 8214
+    },
+    {
+        "customer_id": 1000,
+        "customer_region": "South",
+        "customer_status": "Active",
+        "loyalty_points": 9505
+    }
+]

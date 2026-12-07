@@ -1,0 +1,501 @@
+feedback_id,customer_id,rating,feedback
+1,746,1,Poor customer service
+2,340,4,Poor customer service
+3,247,2,Poor customer service
+4,775,3,Average experience
+5,455,1,Excellent service
+6,409,3,Good experience
+7,455,4,Excellent service
+8,949,2,Poor customer service
+9,680,5,Excellent service
+10,307,5,Very disappointed
+11,60,2,Average experience
+12,226,1,Very disappointed
+13,288,2,Poor customer service
+14,741,4,Very disappointed
+15,629,2,Very disappointed
+16,870,4,Average experience
+17,276,3,Poor customer service
+18,793,4,Good experience
+19,331,1,Very disappointed
+20,289,2,Good experience
+21,762,2,Average experience
+22,179,2,Average experience
+23,525,1,Excellent service
+24,281,1,Poor customer service
+25,727,2,Average experience
+26,114,3,Average experience
+27,253,4,Very disappointed
+28,111,3,Very disappointed
+29,347,3,Poor customer service
+30,289,5,Excellent service
+31,394,2,Poor customer service
+32,577,4,Excellent service
+33,167,3,Good experience
+34,378,4,Excellent service
+35,245,2,Good experience
+36,673,2,Very disappointed
+37,814,3,Very disappointed
+38,299,3,Good experience
+39,954,2,Excellent service
+40,330,5,Good experience
+41,538,4,Good experience
+42,48,3,Excellent service
+43,934,2,Very disappointed
+44,446,4,Good experience
+45,927,5,Very disappointed
+46,93,4,Good experience
+47,102,4,Average experience
+48,975,2,Very disappointed
+49,143,2,Excellent service
+50,310,1,Poor customer service
+51,476,5,Good experience
+52,927,1,Average experience
+53,701,2,Very disappointed
+54,181,4,Poor customer service
+55,619,2,Poor customer service
+56,880,1,Poor customer service
+57,227,2,Average experience
+58,770,1,Good experience
+59,125,2,Very disappointed
+60,161,5,Excellent service
+61,310,5,Average experience
+62,8,2,Good experience
+63,47,4,Excellent service
+64,688,5,Excellent service
+65,109,5,Good experience
+66,659,2,Good experience
+67,383,5,Good experience
+68,502,5,Poor customer service
+69,87,5,Excellent service
+70,3,1,Excellent service
+71,189,5,Average experience
+72,441,1,Poor customer service
+73,150,2,Average experience
+74,386,3,Poor customer service
+75,66,5,Average experience
+76,363,5,Average experience
+77,3,4,Very disappointed
+78,637,2,Good experience
+79,1,3,Average experience
+80,745,2,Good experience
+81,761,2,Excellent service
+82,986,4,Poor customer service
+83,477,5,Excellent service
+84,292,3,Poor customer service
+85,297,4,Average experience
+86,858,2,Poor customer service
+87,14,1,Very disappointed
+88,303,3,Good experience
+89,694,5,Excellent service
+90,943,1,Poor customer service
+91,998,4,Poor customer service
+92,993,4,Poor customer service
+93,349,1,Average experience
+94,182,4,Poor customer service
+95,69,2,Excellent service
+96,803,5,Good experience
+97,568,1,Average experience
+98,489,5,Excellent service
+99,417,1,Very disappointed
+100,62,2,Good experience
+101,252,1,Excellent service
+102,401,4,Very disappointed
+103,697,4,Excellent service
+104,396,4,Poor customer service
+105,210,3,Good experience
+106,139,2,Good experience
+107,701,4,Excellent service
+108,553,3,Very disappointed
+109,160,1,Good experience
+110,388,5,Average experience
+111,663,5,Average experience
+112,425,2,Poor customer service
+113,86,1,Average experience
+114,867,2,Very disappointed
+115,320,2,Excellent service
+116,42,1,Good experience
+117,465,3,Good experience
+118,584,5,Very disappointed
+119,930,2,Good experience
+120,720,1,Good experience
+121,147,3,Poor customer service
+122,353,5,Very disappointed
+123,872,4,Poor customer service
+124,628,2,Good experience
+125,995,4,Very disappointed
+126,731,3,Excellent service
+127,503,5,Good experience
+128,821,4,Poor customer service
+129,351,5,Excellent service
+130,904,3,Good experience
+131,942,5,Good experience
+132,43,1,Excellent service
+133,798,3,Excellent service
+134,835,4,Average experience
+135,168,4,Poor customer service
+136,300,2,Poor customer service
+137,456,2,Average experience
+138,66,2,Poor customer service
+139,188,3,Average experience
+140,966,3,Good experience
+141,986,2,Poor customer service
+142,973,3,Poor customer service
+143,322,4,Very disappointed
+144,481,4,Average experience
+145,542,4,Very disappointed
+146,301,5,Poor customer service
+147,164,2,Average experience
+148,834,5,Average experience
+149,726,3,Excellent service
+150,23,3,Poor customer service
+151,641,2,Average experience
+152,6,4,Very disappointed
+153,133,5,Poor customer service
+154,335,4,Very disappointed
+155,952,3,Excellent service
+156,147,1,Poor customer service
+157,785,2,Poor customer service
+158,897,4,Poor customer service
+159,184,5,Good experience
+160,758,3,Excellent service
+161,629,4,Very disappointed
+162,797,2,Average experience
+163,702,3,Good experience
+164,75,2,Very disappointed
+165,113,3,Poor customer service
+166,890,3,Excellent service
+167,191,2,Good experience
+168,300,4,Poor customer service
+169,564,1,Average experience
+170,933,3,Poor customer service
+171,741,5,Poor customer service
+172,879,2,Average experience
+173,120,5,Average experience
+174,715,1,Poor customer service
+175,25,2,Good experience
+176,666,5,Very disappointed
+177,138,1,Average experience
+178,464,5,Good experience
+179,793,2,Good experience
+180,456,2,Excellent service
+181,949,5,Average experience
+182,325,1,Poor customer service
+183,500,4,Poor customer service
+184,13,4,Good experience
+185,417,2,Good experience
+186,870,5,Poor customer service
+187,206,1,Excellent service
+188,69,2,Good experience
+189,28,1,Very disappointed
+190,300,5,Average experience
+191,130,4,Average experience
+192,792,5,Good experience
+193,210,2,Poor customer service
+194,870,4,Very disappointed
+195,391,1,Very disappointed
+196,171,5,Very disappointed
+197,416,4,Excellent service
+198,715,2,Poor customer service
+199,9,3,Average experience
+200,622,3,Poor customer service
+201,898,5,Good experience
+202,25,5,Average experience
+203,940,4,Average experience
+204,582,1,Excellent service
+205,888,2,Good experience
+206,268,5,Average experience
+207,782,1,Very disappointed
+208,953,2,Average experience
+209,52,1,Excellent service
+210,111,3,Average experience
+211,401,1,Poor customer service
+212,354,5,Excellent service
+213,554,1,Good experience
+214,975,5,Very disappointed
+215,591,1,Average experience
+216,262,1,Excellent service
+217,289,1,Average experience
+218,248,1,Average experience
+219,416,4,Very disappointed
+220,349,1,Good experience
+221,854,3,Good experience
+222,535,1,Average experience
+223,528,2,Poor customer service
+224,318,4,Average experience
+225,361,5,Excellent service
+226,202,1,Very disappointed
+227,655,1,Excellent service
+228,945,4,Very disappointed
+229,954,3,Poor customer service
+230,289,4,Excellent service
+231,499,4,Very disappointed
+232,269,1,Excellent service
+233,986,5,Excellent service
+234,159,4,Excellent service
+235,415,5,Very disappointed
+236,711,5,Good experience
+237,496,1,Poor customer service
+238,96,1,Average experience
+239,529,4,Poor customer service
+240,819,5,Poor customer service
+241,116,1,Very disappointed
+242,585,4,Poor customer service
+243,450,3,Very disappointed
+244,754,5,Good experience
+245,680,2,Good experience
+246,424,1,Poor customer service
+247,891,1,Average experience
+248,886,1,Average experience
+249,993,5,Good experience
+250,384,2,Average experience
+251,366,5,Excellent service
+252,603,3,Poor customer service
+253,336,4,Good experience
+254,559,3,Good experience
+255,374,2,Good experience
+256,593,5,Very disappointed
+257,168,3,Good experience
+258,398,4,Good experience
+259,97,4,Poor customer service
+260,344,5,Excellent service
+261,69,3,Very disappointed
+262,834,3,Poor customer service
+263,439,5,Poor customer service
+264,620,2,Excellent service
+265,835,2,Excellent service
+266,156,5,Average experience
+267,210,2,Poor customer service
+268,184,4,Poor customer service
+269,441,5,Very disappointed
+270,831,2,Average experience
+271,325,1,Average experience
+272,831,1,Good experience
+273,328,2,Very disappointed
+274,380,3,Poor customer service
+275,110,2,Excellent service
+276,824,5,Poor customer service
+277,838,2,Excellent service
+278,549,5,Poor customer service
+279,129,1,Poor customer service
+280,784,2,Very disappointed
+281,886,2,Poor customer service
+282,813,4,Poor customer service
+283,467,1,Excellent service
+284,900,5,Average experience
+285,144,3,Good experience
+286,710,4,Very disappointed
+287,944,4,Good experience
+288,2,5,Excellent service
+289,9,4,Excellent service
+290,150,1,Excellent service
+291,848,2,Average experience
+292,145,2,Average experience
+293,692,3,Poor customer service
+294,222,1,Average experience
+295,757,4,Poor customer service
+296,481,1,Very disappointed
+297,855,4,Excellent service
+298,695,5,Very disappointed
+299,647,4,Excellent service
+300,386,3,Very disappointed
+301,445,3,Poor customer service
+302,413,4,Poor customer service
+303,304,1,Very disappointed
+304,625,4,Very disappointed
+305,876,2,Good experience
+306,295,3,Excellent service
+307,18,5,Average experience
+308,156,2,Average experience
+309,968,2,Poor customer service
+310,699,3,Good experience
+311,800,4,Very disappointed
+312,206,2,Good experience
+313,858,1,Very disappointed
+314,78,3,Good experience
+315,639,1,Poor customer service
+316,22,3,Average experience
+317,490,2,Poor customer service
+318,52,1,Average experience
+319,505,5,Excellent service
+320,85,3,Excellent service
+321,764,1,Excellent service
+322,71,4,Good experience
+323,430,1,Excellent service
+324,517,1,Good experience
+325,411,3,Very disappointed
+326,586,2,Average experience
+327,865,4,Average experience
+328,613,4,Very disappointed
+329,941,2,Good experience
+330,327,3,Very disappointed
+331,513,2,Average experience
+332,504,1,Very disappointed
+333,192,1,Average experience
+334,585,4,Poor customer service
+335,584,1,Average experience
+336,394,2,Very disappointed
+337,947,4,Poor customer service
+338,874,3,Good experience
+339,832,2,Excellent service
+340,898,2,Excellent service
+341,966,4,Good experience
+342,837,4,Poor customer service
+343,374,2,Very disappointed
+344,146,3,Poor customer service
+345,552,3,Average experience
+346,879,5,Good experience
+347,738,4,Good experience
+348,298,1,Excellent service
+349,831,1,Good experience
+350,22,5,Poor customer service
+351,681,1,Excellent service
+352,312,4,Excellent service
+353,328,1,Very disappointed
+354,25,5,Average experience
+355,287,2,Good experience
+356,508,1,Poor customer service
+357,978,2,Excellent service
+358,901,2,Good experience
+359,328,4,Good experience
+360,391,5,Good experience
+361,832,1,Excellent service
+362,929,1,Excellent service
+363,740,1,Very disappointed
+364,54,5,Very disappointed
+365,603,2,Excellent service
+366,567,4,Very disappointed
+367,117,1,Average experience
+368,875,5,Excellent service
+369,178,5,Good experience
+370,344,3,Excellent service
+371,344,5,Very disappointed
+372,775,2,Very disappointed
+373,700,1,Very disappointed
+374,758,2,Excellent service
+375,946,3,Good experience
+376,649,4,Poor customer service
+377,435,1,Good experience
+378,789,4,Poor customer service
+379,175,5,Excellent service
+380,525,1,Good experience
+381,141,4,Very disappointed
+382,69,3,Very disappointed
+383,311,4,Average experience
+384,788,4,Excellent service
+385,893,3,Good experience
+386,76,1,Excellent service
+387,358,5,Good experience
+388,691,2,Excellent service
+389,883,5,Poor customer service
+390,510,2,Very disappointed
+391,459,5,Very disappointed
+392,298,2,Excellent service
+393,572,5,Excellent service
+394,765,3,Good experience
+395,684,4,Very disappointed
+396,239,4,Poor customer service
+397,752,3,Excellent service
+398,776,1,Poor customer service
+399,832,4,Poor customer service
+400,491,1,Very disappointed
+401,508,4,Poor customer service
+402,891,2,Very disappointed
+403,556,2,Poor customer service
+404,950,2,Poor customer service
+405,558,5,Average experience
+406,26,1,Poor customer service
+407,901,2,Poor customer service
+408,947,4,Good experience
+409,607,2,Good experience
+410,436,4,Poor customer service
+411,455,5,Very disappointed
+412,12,5,Good experience
+413,459,4,Excellent service
+414,973,4,Average experience
+415,174,2,Very disappointed
+416,939,5,Very disappointed
+417,991,5,Excellent service
+418,475,3,Very disappointed
+419,598,2,Average experience
+420,580,5,Excellent service
+421,139,3,Average experience
+422,638,4,Poor customer service
+423,477,2,Poor customer service
+424,331,5,Poor customer service
+425,390,3,Excellent service
+426,563,2,Very disappointed
+427,379,5,Excellent service
+428,325,1,Excellent service
+429,941,3,Excellent service
+430,792,4,Excellent service
+431,914,4,Average experience
+432,495,5,Very disappointed
+433,193,5,Excellent service
+434,977,2,Very disappointed
+435,981,3,Poor customer service
+436,360,1,Very disappointed
+437,546,4,Excellent service
+438,664,1,Average experience
+439,539,4,Excellent service
+440,58,3,Excellent service
+441,5,5,Good experience
+442,269,3,Very disappointed
+443,721,2,Very disappointed
+444,971,4,Very disappointed
+445,856,4,Average experience
+446,655,4,Excellent service
+447,642,2,Excellent service
+448,793,2,Very disappointed
+449,201,1,Excellent service
+450,105,2,Average experience
+451,649,1,Excellent service
+452,660,5,Poor customer service
+453,856,1,Poor customer service
+454,282,2,Very disappointed
+455,773,1,Poor customer service
+456,678,5,Average experience
+457,153,2,Good experience
+458,233,2,Poor customer service
+459,620,2,Excellent service
+460,650,5,Excellent service
+461,394,2,Excellent service
+462,14,4,Good experience
+463,21,2,Average experience
+464,805,2,Poor customer service
+465,667,4,Good experience
+466,266,5,Poor customer service
+467,373,2,Poor customer service
+468,968,3,Excellent service
+469,715,3,Poor customer service
+470,906,1,Average experience
+471,313,4,Very disappointed
+472,377,4,Poor customer service
+473,262,1,Poor customer service
+474,556,4,Good experience
+475,371,3,Average experience
+476,963,3,Good experience
+477,261,3,Excellent service
+478,288,4,Poor customer service
+479,918,5,Very disappointed
+480,679,4,Average experience
+481,950,5,Good experience
+482,683,3,Very disappointed
+483,204,3,Very disappointed
+484,760,2,Average experience
+485,671,5,Poor customer service
+486,646,2,Poor customer service
+487,853,4,Good experience
+488,445,4,Average experience
+489,531,3,Good experience
+490,158,1,Poor customer service
+491,485,3,Very disappointed
+492,483,1,Very disappointed
+493,923,5,Average experience
+494,250,2,Poor customer service
+495,790,5,Very disappointed
+496,224,3,Average experience
+497,250,4,Very disappointed
+498,708,3,Very disappointed
+499,33,3,Excellent service
+500,782,3,Average experience
