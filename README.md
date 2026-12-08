@@ -133,7 +133,6 @@ AI-Enterprise-Platform/
 ├── create_tables.py
 ├── test_database.py
 └── README.md
-Note: This is the documented project structure. Some folders or files may be created as development progresses.
 
 ⸻
 
